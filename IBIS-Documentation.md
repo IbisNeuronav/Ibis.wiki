@@ -3,8 +3,8 @@ The IBIS platform is currently maintained for Ubuntu 14.04 and macOS > 10.6. The
 
 These instruction assume you are compiling IBIS in a folder called `<basedir>`. We will put source code in `<basedir>/src` and build in `<basedir>/build`.
 ## Getting the code
-`>mkdir <basedir>;cd <basedir>`
-`>git clone https://github.com/IbisNeuronav/Ibis.git src`
+`>mkdir <basedir>;cd <basedir>
+>git clone https://github.com/IbisNeuronav/Ibis.git src`
 ## Installing requirements
 ### Ubuntu 14.04
 To install the required packages:
