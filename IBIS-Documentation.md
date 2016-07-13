@@ -6,21 +6,32 @@ These instruction assume you are compiling IBIS in a folder called `<basedir>`. 
 `> mkdir <basedir>`  
 `> cd <basedir>`   
 `> git clone https://github.com/IbisNeuronav/Ibis.git src`  
+  
 For every official release of IBIS, a branch called `release-x.y` is created where `x.y` is the version of the release. To get the code for a particular release, do the following:  
+  
 `> cd src`  
 `> git checkout release-x.y`  
 ## Installing dependencies  
 ### Ubuntu 14.04
 A certain number of basic packages are required to build IBIS. To make sure they are installed, type the following:  
+  
 `> sudo apt-get install git cmake libqt5-dev g++ libxt-dev`  
 ### macOS
-The only required dependency on macOS is Qt5. The simplest way to get Qt5 is to download the latest online installer from <https://www.qt.io/download-open-source/>.
+The only required dependency on macOS is Qt5. The simplest way to get Qt5 is to download the latest online installer from <https://www.qt.io/download-open-source/>.  
 ## Building
-The easiest way to build IBIS from scratch is to use the SuperBuild mechanism which will build IBIS and will also download and build all of the dependencies in the proper version and with required compilation flags. To run the SuperBuild, type this:
+The easiest way to build IBIS from scratch is to use the SuperBuild mechanism which will build IBIS and will also download and build all of the dependencies in the proper version and with required compilation flags. To run the SuperBuild, type this:  
+
 `> mkdir <basedir>/build`  
 `> cd <basedir>/build`  
 `> cmake <basedir>/src/IbisSuperBuild`  
-On Ubuntu, cmake should be able to find Qt5 if it is installed through the standard package manager. On macOS, where Qt is typically installed in the home folder, you might need to tell cmake where Qt5 is located:
+  
+On Ubuntu, cmake should be able to find Qt5 if it is installed through the standard package manager. On macOS, where Qt is typically installed in the home folder, you might need to tell cmake where Qt5 is located:  
+  
 `> cmake -DQT5_DIR:PATH=<path of qt5> <basedir>/src/IbisSuperBuild`  
+  
 where `<path of qt5>` should be replaced by the path of the directory that contains the file `Qt5Config.cmake`.  
+
+Once cmake succeeded just make:
+  
+`> make`  
 # Contributing to Ibis
