@@ -27,7 +27,7 @@ The easiest way to build IBIS from scratch is to use the SuperBuild mechanism wh
   
 On Ubuntu, cmake should be able to find Qt5 if it is installed through the standard package manager. On macOS, where Qt is typically installed in the home folder, you might need to tell cmake where Qt5 is located:  
   
-`> cmake -DQT5_DIR:PATH=<path of qt5> <basedir>/src/IbisSuperBuild`  
+`> cmake -DQt5_DIR:PATH=<path of qt5> <basedir>/src/IbisSuperBuild`  
   
 where `<path of qt5>` should be replaced by the path of the directory that contains the file `Qt5Config.cmake`.  
 
