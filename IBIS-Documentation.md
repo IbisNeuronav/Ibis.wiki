@@ -1,5 +1,5 @@
 # Build Instructions
-The IBIS platform is currently maintained for Ubuntu 14.04 and macOS > 10.6. The program may be compiled on various other platforms as it relies only on cross-platform libraries, but it is not guaranteed. 
+The IBIS platform is currently maintained for Ubuntu 16.04 and macOS > 10.6. The program may be compiled on various other platforms as it relies only on cross-platform libraries, but it is not guaranteed. Minimum required version of cmake is 3.5. 
 
 These instruction assume you are compiling IBIS in a folder called `<basedir>`. We will put source code in `<basedir>/src` and build in `<basedir>/build`.
 ## Getting the code
