@@ -12,9 +12,12 @@ For every official release of IBIS, a branch called `release-x.y` is created whe
 `> cd src`  
 `> git checkout release-x.y`  
 ## Installing dependencies  
-### Ubuntu 14.04
+### Ubuntu
 A certain number of basic packages are required to build IBIS. To make sure they are installed, type the following:  
+### Ubuntu 16.04
+`> sudo apt-get install git cmake g++ libxt-dev qttools5-dev libqt5x11extras5-dev`  
   
+### Ubuntu 14.04
 `> sudo apt-get install git cmake libqt5-dev g++ libxt-dev`  
 ### macOS
 The only required dependency on macOS is Qt5. The simplest way to get Qt5 is to download the latest online installer from <https://www.qt.io/download-open-source/>.  
