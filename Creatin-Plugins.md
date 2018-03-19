@@ -5,9 +5,11 @@ To better understand how plugins are created, go to the directory IbisPlugins an
 3. Create file declare-plugin.cmake with the following line:
 
 	not dependent on other plugin:
+
 	DeclarePlugin( PluginName NO DESCRIPTION "plugin description" )
 
 	depending on OtherPlugin:
+
 	DeclarePlugin( PluginName NO DEPENDS OtherPlugin DESCRIPTION "description" )
 
 	Use "YES" instead of "NO" if you want your plugin to be build by default.
