@@ -1,0 +1,27 @@
+To better understand how plugins are created, go to the directory IbisPlugins and investigate its content. Plugins may depend on other plugins. Take ImageFilterPlugin as example of plugin that does not depend on other plugin or USManualCalibration es example of plugin that does. 
+
+1. Create a subdirectory <PluginName> in the directory IbisPlugins 
+2. Go to directory PluginName
+3. Create file declare-plugin.cmake with the following line:
+
+	not dependent on other plugin:
+	DeclarePlugin( PluginName NO DESCRIPTION "plugin description" )
+
+	depending on OtherPlugin:
+	DeclarePlugin( PluginName NO DEPENDS OtherPlugin DESCRIPTION "description" )
+
+	Use "YES" instead of "NO" if you want your plugin to be build by default.
+
+4. Create class PluginNamePluginInterface.
+5. Create CmakeLists.txt, see how it is done in existing plugins
+	set( PluginSrc pluginnameplugininterface.cpp ... )
+
+	set( PluginHdr pluginnameplugininterface.h ... )
+
+	set( PluginHdrMoc ... )
+
+	set( PluginUi *.ui )
+
+	DefinePlugin( "${PluginSrc}" "${PluginHdr}" "${PluginHdrMoc}" "${PluginUi}" )
+
+If you want to develop a private plugin, create a subdirectory IbisPluginsExtra in directory ibis and put your plugin in IbisPluginsExtra.
