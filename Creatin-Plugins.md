@@ -1,4 +1,4 @@
-To better understand how plugins are created, go to the directory IbisPlugins and investigate its content. Plugins may depend on other plugins. Take ImageFilterPlugin as example of plugin that does not depend on other plugin or USManualCalibration es example of plugin that does. 
+To better understand how plugins are created, go to the directory IbisPlugins and investigate its content. Plugins may depend on other plugins. Take ImageFilterPlugin as example of a plugin that does not depend on other plugin or USManualCalibration es example of plugin that does. 
 
 1. Create a subdirectory PluginName in the directory IbisPlugins 
 2. Go to directory PluginName
