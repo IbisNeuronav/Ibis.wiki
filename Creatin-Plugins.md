@@ -16,6 +16,7 @@ To better understand how plugins are created, go to the directory IbisPlugins an
 
 4. Create class PluginNamePluginInterface.
 5. Create CmakeLists.txt, see how it is done in existing plugins
+
 	set( PluginSrc pluginnameplugininterface.cpp ... )
 
 	set( PluginHdr pluginnameplugininterface.h ... )
