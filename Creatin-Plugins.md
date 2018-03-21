@@ -1,8 +1,8 @@
-There are 2 basic types of plugins - tool plugin and object plugin. Object plugin is used to create a scene object, tool plugin to provide some functionality.  
+There are two basic types of plugins - tool plugin and object plugin. Object plugin is used to create a scene object, tool plugin to provide some functionality.  
 To better understand how plugins are created, go to the directory IbisPlugins and investigate its content. 
 E.g. LandmarkRegistrationObject is an object plugin, ImageFilterPlugin is a tool plugin.
 
-Plugins may depend on other plugins. Take ImageFilterPlugin as example of a plugin that does not depend on other plugin or USManualCalibration es example of a plugin that does.  
+Plugins may depend on other plugins. Take ImageFilterPlugin as example of a plugin that does not depend on other plugin, USManualCalibration es example of a plugin that does.  
 
 1. Create a subdirectory PluginName in the directory IbisPlugins 
 2. Go to directory PluginName
