@@ -1,6 +1,6 @@
 # Developers 
 
-[Build Instructions](Build Instructions)
+[Build Instructions](Build-Instructions)
 [Creating Plugins](Creating Plugins)
 
 # Users
