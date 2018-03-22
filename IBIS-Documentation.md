@@ -1,11 +1,11 @@
 # Developers 
 
-[Build Instructions](Build-Instructions)
-[Creating Plugins](Creating-Plugins)
+* [Build Instructions](Build-Instructions)
+* [Creating Plugins](Creating-Plugins)
 
 # Users
 
-[Landmark Registration in ibis](Landmark-Registration-in-ibis)
+* [Landmark Registration in ibis](Landmark-Registration-in-ibis)
 
 # Contributing to Ibis
 The easiest way to contribute to IBIS is by reporting a bug. Anybody can file a bug report with our [github issue tracking system](https://github.com/IbisNeuronav/Ibis/issues). Please provide as much details as possible.  
