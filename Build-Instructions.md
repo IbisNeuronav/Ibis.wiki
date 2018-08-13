@@ -17,10 +17,14 @@ A certain number of basic packages are required to build IBIS. To make sure they
 `> sudo apt-get install git cmake g++ libxt-dev qttools5-dev libqt5x11extras5-dev`  
 
 #### packages needed for OpenCL: 
-`> ocl-icd-libopencl1` 
-`> ocl-icd-opencl-dev` 
-`> opencl-headers` 
-`> nvidia-<driver#>-dev` 
+ocl-icd-libopencl1
+
+ocl-icd-opencl-dev
+
+opencl-headers 
+
+nvidia-<driver#>-dev 
+
  
 where `<path of qt5>` should be replaced by the path of the directory that contains the file `Qt5Config.cmake`.  
 
