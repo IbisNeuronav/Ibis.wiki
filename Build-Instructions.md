@@ -16,7 +16,7 @@ A certain number of basic packages are required to build IBIS. To make sure they
 ### Ubuntu 16.04
 `> sudo apt-get install git cmake g++ libxt-dev qttools5-dev libqt5x11extras5-dev`  
 
-`> packages needed for OpenCL:` 
+#### packages needed for OpenCL: 
 `> ocl-icd-libopencl1` 
 `> ocl-icd-opencl-dev` 
 `> opencl-headers` 
