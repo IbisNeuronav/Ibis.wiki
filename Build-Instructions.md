@@ -23,11 +23,11 @@ A certain number of basic packages are required to build IBIS. To make sure they
 ### macOS
 The only required dependency on macOS is Qt5. The simplest way to get Qt5 is to download the latest online installer from <https://www.qt.io/download-open-source/>.  
 
-### With OpenCL (needed to build GPU registration and US reconstruction)
- ocl-icd-libopencl1
- ocl-icd-opencl-dev
- opencl-headers 
- nvidia-<driver#>-dev 
+### With OpenCL, under Linux (needed to build GPU registration and US reconstruction)
+* ocl-icd-libopencl1
+* ocl-icd-opencl-dev
+* opencl-headers 
+* nvidia-<driver#>-dev 
 
 ## Building
 The easiest way to build IBIS from scratch is to use the SuperBuild mechanism which will build IBIS and will also download and build all of the dependencies in the proper version and with required compilation flags. To run the SuperBuild, type this:  
