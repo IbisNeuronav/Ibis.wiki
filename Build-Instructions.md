@@ -18,7 +18,9 @@ A certain number of basic packages are required to build IBIS. To make sure they
 ### Ubuntu 18.04
 `> sudo apt-get install git cmake g++ libxt-dev qttools5-dev libqt5x11extras5-dev`
 
-To enable plugins that require OpenCL for GPU computing, install the following extra packages: `ocl-icd-libopencl1 ocl-icd-opencl-dev opencl-headers`
+Optionally, you can also install package `cmake-qt-gui` to facilitate configuration.
+
+To enable plugins that require OpenCL for GPU computing, install the following extra packages: `ocl-icd-libopencl1 ocl-icd-opencl-dev opencl-headers nvidia-cuda-dev`
   
 ### Ubuntu 16.04
 `> sudo apt-get install git cmake g++ libxt-dev qttools5-dev libqt5x11extras5-dev`
