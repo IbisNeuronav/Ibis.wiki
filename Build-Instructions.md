@@ -15,6 +15,12 @@ For every official release of IBIS, a branch called `release-x.y` is created whe
 A certain number of basic packages are required to build IBIS. To make sure they are installed, type the following:  
 ### Ubuntu 16.04
 `> sudo apt-get install git cmake g++ libxt-dev qttools5-dev libqt5x11extras5-dev`  
+ 
+where `<path of qt5>` should be replaced by the path of the directory that contains the file `Qt5Config.cmake`.  
+
+Once cmake succeeded just make:
+  
+`> make`  
 
 #### packages needed for OpenCL: 
 ocl-icd-libopencl1
@@ -24,10 +30,3 @@ ocl-icd-opencl-dev
 opencl-headers 
 
 nvidia-<driver#>-dev 
-
- 
-where `<path of qt5>` should be replaced by the path of the directory that contains the file `Qt5Config.cmake`.  
-
-Once cmake succeeded just make:
-  
-`> make`  
