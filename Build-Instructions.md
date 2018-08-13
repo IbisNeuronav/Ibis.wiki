@@ -10,6 +10,7 @@ For every official release of IBIS, a branch called `release-x.y` is created whe
   
 `> cd src`  
 `> git checkout release-x.y`  
+
 ## Installing dependencies  
 ### Ubuntu
 A certain number of basic packages are required to build IBIS. To make sure they are installed, type the following:
@@ -17,13 +18,14 @@ A certain number of basic packages are required to build IBIS. To make sure they
 ### Ubuntu 18.04
 `> sudo apt-get install git cmake g++ libxt-dev qttools5-dev libqt5x11extras5-dev`
 
-Additionnal optional packages for GPU computing: `ocl-icd-libopencl1 ocl-icd-opencl-dev opencl-headers`
-For PointGrey camera support: Install FlyCapture2 and the following dependencies: 
+To enable plugins that require OpenCL for GPU computing, install the following extra packages: `ocl-icd-libopencl1 ocl-icd-opencl-dev opencl-headers`
   
 ### Ubuntu 16.04
 `> sudo apt-get install git cmake g++ libxt-dev qttools5-dev libqt5x11extras5-dev`
 
-additionnal optional packages for GPU computing: `ocl-icd-libopencl1 ocl-icd-opencl-dev opencl-headers nvidia-<driver#>-dev`
+To enable plugins that require OpenCL for GPU computing, install the following extra packages: `ocl-icd-libopencl1 ocl-icd-opencl-dev opencl-headers nvidia-<driver#>-dev`
+
+For PointGrey camera support: Install [FlyCapture2](https://www.ptgrey.com/flycapture-sdk) and the following dependencies: `libgtkmm-2.4-dev libglademm-2.4-dev libgtkglextmm-x11-1.2-dev`
   
 ### Ubuntu 14.04
 `> sudo apt-get install git cmake libqt5-dev g++ libxt-dev`  
