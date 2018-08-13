@@ -12,14 +12,23 @@ For every official release of IBIS, a branch called `release-x.y` is created whe
 `> git checkout release-x.y`  
 ## Installing dependencies  
 ### Ubuntu
-A certain number of basic packages are required to build IBIS. To make sure they are installed, type the following:  
+A certain number of basic packages are required to build IBIS. To make sure they are installed, type the following:
+  
 ### Ubuntu 16.04
-`> sudo apt-get install git cmake g++ libxt-dev qttools5-dev libqt5x11extras5-dev`  
+`> sudo apt-get install git cmake g++ libxt-dev qttools5-dev libqt5x11extras5-dev`
   
 ### Ubuntu 14.04
 `> sudo apt-get install git cmake libqt5-dev g++ libxt-dev`  
+
 ### macOS
 The only required dependency on macOS is Qt5. The simplest way to get Qt5 is to download the latest online installer from <https://www.qt.io/download-open-source/>.  
+
+### With OpenCL (needed to build GPU registration and US reconstruction)
+ ocl-icd-libopencl1
+ ocl-icd-opencl-dev
+ opencl-headers 
+ nvidia-<driver#>-dev 
+
 ## Building
 The easiest way to build IBIS from scratch is to use the SuperBuild mechanism which will build IBIS and will also download and build all of the dependencies in the proper version and with required compilation flags. To run the SuperBuild, type this:  
 
