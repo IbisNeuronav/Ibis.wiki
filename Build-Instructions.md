@@ -13,21 +13,23 @@ For every official release of IBIS, a branch called `release-x.y` is created whe
 ## Installing dependencies  
 ### Ubuntu
 A certain number of basic packages are required to build IBIS. To make sure they are installed, type the following:
+
+### Ubuntu 18.04
+`> sudo apt-get install git cmake g++ libxt-dev qttools5-dev libqt5x11extras5-dev`
+
+Additionnal optional packages for GPU computing: `ocl-icd-libopencl1 ocl-icd-opencl-dev opencl-headers`
+For PointGrey camera support: Install FlyCapture2 and the following dependencies: 
   
 ### Ubuntu 16.04
 `> sudo apt-get install git cmake g++ libxt-dev qttools5-dev libqt5x11extras5-dev`
+
+additionnal optional packages for GPU computing: `ocl-icd-libopencl1 ocl-icd-opencl-dev opencl-headers nvidia-<driver#>-dev`
   
 ### Ubuntu 14.04
 `> sudo apt-get install git cmake libqt5-dev g++ libxt-dev`  
 
 ### macOS
-The only required dependency on macOS is Qt5. The simplest way to get Qt5 is to download the latest online installer from <https://www.qt.io/download-open-source/>.  
-
-### With OpenCL, under Linux (needed to build GPU registration and US reconstruction)
-* ocl-icd-libopencl1
-* ocl-icd-opencl-dev
-* opencl-headers 
-* nvidia-<driver#>-dev 
+The only required dependency on macOS is Qt5. The simplest way to get Qt5 is to download the latest online installer from <https://www.qt.io/download-open-source/>.   
 
 ## Building
 The easiest way to build IBIS from scratch is to use the SuperBuild mechanism which will build IBIS and will also download and build all of the dependencies in the proper version and with required compilation flags. To run the SuperBuild, type this:  
