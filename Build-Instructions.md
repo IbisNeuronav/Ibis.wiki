@@ -11,18 +11,26 @@ For every official release of IBIS, a branch called `release-x.y` is created whe
 `> cd src`  
 `> git checkout release-x.y`  
 
-## Installing dependencies  
-### Ubuntu
-A certain number of basic packages are required to build IBIS. To make sure they are installed, type the following:
+## Installing dependencies 
 
 ### Ubuntu 18.04
+
+Install mandatory dependencies:
+
 `> sudo apt-get install git cmake g++ libxt-dev qttools5-dev libqt5x11extras5-dev`
 
 Optionally, you can also install package `cmake-qt-gui` to facilitate configuration.
 
 To enable plugins that require OpenCL for GPU computing, install the following extra packages: `ocl-icd-libopencl1 ocl-icd-opencl-dev opencl-headers nvidia-cuda-dev`
+
+PointGrey has not released a driver for Ubuntu 18.04 so the cameras are not yet supported.
   
 ### Ubuntu 16.04
+
+Download and install Qt 5.9 from <https://www.qt.io/download-open-source/>. Ibis doesn't build anymore with the default version of Qt distributed with Ubuntu 16.04 (Qt 5.5.1). 
+
+Install other mandatory dependencies:
+
 `> sudo apt-get install git cmake g++ libxt-dev qttools5-dev libqt5x11extras5-dev`
 
 To enable plugins that require OpenCL for GPU computing, install the following extra packages: `ocl-icd-libopencl1 ocl-icd-opencl-dev opencl-headers nvidia-<driver#>-dev`
@@ -30,6 +38,9 @@ To enable plugins that require OpenCL for GPU computing, install the following e
 For PointGrey camera support: Install [FlyCapture2](https://www.ptgrey.com/flycapture-sdk) and the following dependencies: `libgtkmm-2.4-dev libglademm-2.4-dev libgtkglextmm-x11-1.2-dev`
   
 ### Ubuntu 14.04
+
+Install mandatory dependencies:
+
 `> sudo apt-get install git cmake libqt5-dev g++ libxt-dev`  
 
 ### macOS
