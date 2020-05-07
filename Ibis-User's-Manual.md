@@ -1,1 +1,0 @@
-[[imagesIbisMainWindowWithMRI.png]]
