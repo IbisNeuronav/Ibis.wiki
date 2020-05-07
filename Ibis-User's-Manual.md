@@ -10,7 +10,16 @@ When you execute **ibis**, the Main Window will show up. The drawing no. 1 shows
 
 
 ## Toolbox Icons
-1. Zoom In - all 4 views
-2. Zoom Out -all 4 views
-3. Fit To Window - all 4 views
+1. Zoom In - all 4 views.
+2. Zoom Out -all 4 views.
+3. Fit To Window - all 4 views.
+4. Expand Selected View - selected view has a red frame around, when expanded, the other views will be hidden.
+5. Reset Planes - all the planes will be moved to the initial position.
+6. View Front - 
+7. View Back
+8. View Right
+9. View Left
+10. View Bottom
+11. View top
+12. Cursor Position 
 
