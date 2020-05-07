@@ -1,1 +1,1 @@
-[[Ibis/master/images/IbisMainWindowWithMRI.png]]
+[[IbisNeuronav/Ibis/master/images/IbisMainWindowWithMRI.png]]
