@@ -2,7 +2,7 @@ Work in progress.
 
 # Main Window
 
-When you execute **ibis**, the Main Window will show up. The drawing no. 1 shows that window with an object already in scene. Main Window consists of menu bar, toolbox, 4 views, and left side dock.  
+When you launch **ibis**, the Main Window will pop up. The image no. 1 shows that window with an object already in scene. Main Window consists of menu bar, toolbox, 4 views, and left side dock.  
 
 ![IbisMainWindowWithMRI](https://user-images.githubusercontent.com/19712227/81334266-c9d46480-9073-11ea-8598-0769f5197c32.png)
     Image 1. Main Window with an MRI image.
