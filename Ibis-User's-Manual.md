@@ -1,4 +1,4 @@
-## Work in progress.
+## _Work in progress_.
 
 # Main Window
 
