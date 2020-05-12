@@ -1,4 +1,4 @@
-Work in progress.
+## Work in progress.
 
 # Main Window
 
@@ -23,3 +23,7 @@ When you launch **ibis**, the Main Window will pop up. The image no. 1 shows tha
 11. View top - place object top to the camera.
 12. Cursor Position - shows cursor coordinates in image space. The orange cross over the object in all views represents the cursor.
 
+## Menus
+### File Menu
+![ibisfilemenu](https://user-images.githubusercontent.com/19712227/81702610-85f9aa80-9439-11ea-8e53-7427c1d58dd9.png)
+    Image 2. File Menu
