@@ -5,7 +5,6 @@
 When you launch **ibis**, the Main Window will pop up. The image no. 1 shows that window with an object already in scene. Main Window consists of menu bar, toolbox, 4 views, and left side dock. Image no. 1 shows also an object added to the scene to help understand the GUI. Text in red is there to describe the views and their orientation, it will not show in the application.
 
 ![IbisMainWindowWithMRI](https://user-images.githubusercontent.com/19712227/81618956-7dac5b80-93b6-11ea-98e5-2cde23098399.png)
-
     Image 1. Main Window
 
 ## Toolbox Icons
@@ -24,13 +23,11 @@ When you launch **ibis**, the Main Window will pop up. The image no. 1 shows tha
 
 ## Menus and Related Actions
 ### File Menu
-![ibisfilemenu](https://user-images.githubusercontent.com/19712227/81702610-85f9aa80-9439-11ea-8e53-7427c1d58dd9.png)
+![ibisfilemenu](https://user-images.githubusercontent.com/19712227/81702610-85f9aa80-9439-11ea-8e53-7427c1d58dd9.png)    
     Image 2. File Menu
 
 File Menu lists the operations that can be done on files - opening, saving, etc.
 
 ### Open Files
 ![ibisOpenFile](https://user-images.githubusercontent.com/19712227/81707320-919ba000-943e-11ea-8198-17473b2518e5.png)
-
     Image 3. Open File Dialog
-![Image 3. Open File Dialog](https://user-images.githubusercontent.com/19712227/81707320-919ba000-943e-11ea-8198-17473b2518e5.png)
