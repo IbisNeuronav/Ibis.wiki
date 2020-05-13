@@ -29,5 +29,5 @@ When you launch **ibis**, the Main Window will pop up. The image no. 1 shows tha
 File Menu lists the operations that can be done on files - opening, saving, etc.
 
 ### Open Files
-![ibisOpenFile](https://user-images.githubusercontent.com/19712227/81707320-919ba000-943e-11ea-8198-17473b2518e5.png)
+![ibisOpenFile](https://user-images.githubusercontent.com/19712227/81707320-919ba000-943e-11ea-8198-17473b2518e5.png)     
     Image 3. Open File Dialog
