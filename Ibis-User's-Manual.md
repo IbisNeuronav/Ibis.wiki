@@ -1,13 +1,14 @@
 ## _Work in progress_.
+In the manual we intend to describe the interface and give the user simple application examples.
 
 # Main Window
-
 When you launch **ibis**, the Main Window will pop up. The image no. 1 shows that window with an object already in scene. Main Window consists of menu bar, toolbox, 4 views, and left side dock. Image no. 1 shows also an object added to the scene to help understand the GUI. Text in red is there to describe the views and their orientation, it will not show in the application.
 
 ![IbisMainWindowWithMRI](https://user-images.githubusercontent.com/19712227/81618956-7dac5b80-93b6-11ea-98e5-2cde23098399.png)
     Image 1. Main Window
 
-## Toolbox Icons
+## Toolbox Icons 
+   
 1. Zoom In - all 4 views.
 2. Zoom Out -all 4 views.
 3. Fit To Window - all 4 views.
@@ -22,6 +23,7 @@ When you launch **ibis**, the Main Window will pop up. The image no. 1 shows tha
 12. Cursor Position - shows cursor coordinates in image space. The orange cross over the object in all views represents the cursor.
 
 ## Menus and Related Actions
+
 ### File Menu
 ![ibisfilemenu](https://user-images.githubusercontent.com/19712227/81702610-85f9aa80-9439-11ea-8e53-7427c1d58dd9.png)    
     Image 2. File Menu
