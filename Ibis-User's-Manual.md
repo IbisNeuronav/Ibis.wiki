@@ -33,3 +33,6 @@ File Menu lists the operations that can be done on files - opening, saving, etc.
 ### Open Files
 ![ibisOpenFile](https://user-images.githubusercontent.com/19712227/81707320-919ba000-943e-11ea-8198-17473b2518e5.png)     
     Image 3. Open File Dialog
+
+Selecting  FIle Menu->Open File will show the dialog above.  Clicking on "..." button will allow you to browse for the file.
+Drop down list shows all the possible objects that accept children. The default parent is the World Object. If you open a label image, you need to check the appropriate box.
