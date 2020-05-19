@@ -36,3 +36,7 @@ File Menu lists the operations that can be done on files - opening, saving, etc.
 
 Selecting  FIle Menu->Open File will show the dialog above.  Clicking on "..." button will allow you to browse for the file.
 Drop down list shows all the possible objects that accept children. The default parent is the World Object. If you open a label image, you need to check the appropriate box.
+
+### New Object
+![ibisFMNewObj](https://user-images.githubusercontent.com/19712227/82356471-9bd71480-99d1-11ea-81be-a86bfb3feb7a.png)    
+    Image 4. New Object
