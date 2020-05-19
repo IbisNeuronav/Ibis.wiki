@@ -34,9 +34,11 @@ File Menu lists the operations that can be done on files - opening, saving, etc.
 ![ibisOpenFile](https://user-images.githubusercontent.com/19712227/81707320-919ba000-943e-11ea-8198-17473b2518e5.png)     
     Image 3. Open File Dialog
 
-Selecting  FIle Menu->Open File will show the dialog above.  Clicking on "..." button will allow you to browse for the file.
+Selecting  FIle Menu-> Open File will show the dialog above.  Clicking on "..." button will allow you to browse for the file.
 Drop down list shows all the possible objects that accept children. The default parent is the World Object. If you open a label image, you need to check the appropriate box.
 
 ### New Object
 ![ibisFMNewObj](https://user-images.githubusercontent.com/19712227/82356471-9bd71480-99d1-11ea-81be-a86bfb3feb7a.png)    
     Image 4. New Object
+
+File Menu -> New Object will present you with the choice of object that you might create. Point Set will create an object that will allow you to select points using mouse. Generate Surface will show only if your currently selected object is an image and will let you create a corresponding surface that will show in 3D view. Landmark Registration object will create an object consisting of 2 points sets used to perform a rigid registration of the object in the world system. See [Landmark Registration](https://github.com/IbisNeuronav/Ibis/wiki/Landmark-Registration-in-ibis).
