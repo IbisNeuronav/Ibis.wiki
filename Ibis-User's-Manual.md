@@ -77,5 +77,12 @@ Use this option to load previously saved scene. Select scene.xml file when promp
 
 Choosing this option will let you to remove all the objects currently on the scene.
 
+### Exit
 
+Quits the application instantly.## 
+
+## Settings Menu
+
+This menu is used to control hardware configuration and to set paths to frequently used applications or directories.
+_ibis_ is communicating with external devices using Plus Server. The first thing to do is then setting the path to that server using option Preferences.
 
