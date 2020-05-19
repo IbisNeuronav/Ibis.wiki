@@ -42,3 +42,34 @@ Drop down list shows all the possible objects that accept children. The default 
     Image 4. New Object
 
 File Menu -> New Object will present you with the choice of object that you might create. Point Set will create an object that will allow you to select points using mouse. Generate Surface will show only if your currently selected object is an image and will let you create a corresponding surface that will show in 3D view. Landmark Registration object will create an object consisting of 2 points sets used to perform a rigid registration of the object in the world system. See [Landmark Registration](https://github.com/IbisNeuronav/Ibis/wiki/Landmark-Registration-in-ibis).
+
+### Generate
+
+![ibisFMgenerate](https://user-images.githubusercontent.com/19712227/82364049-bf538c80-99dc-11ea-8a0b-6acca4af8c1d.png)    
+    Image 5. Generate
+
+File Menu -> Generate will let you generate a surface of the label volume. It will be grayed if the selected object is not a label.
+
+### Export 
+
+It is available only if the currently selected object can be exported to a file. Surfaces are exported as  VTK (.vtk) files. Images are exported as MINC2 (.mnc) files, acquisitions are exported as series of MINC2 (.mnc) files. Landmark Registration is exported as an MNI tag (.tag) file.
+ 
+### Import
+
+![ibisFMImport](https://user-images.githubusercontent.com/19712227/82365739-10fd1680-99df-11ea-9d5f-6edb946a34f2.png)    
+    Image 6. Import
+
+Two types of objects can be imported - previously saved US Acquisition or Camera object.
+
+### Save Scene
+
+All the objects represented in _ibis_ application form a _scene_. This scene can be saved for later viewing. All  objects in the scene will be saved together with their properties (position, color, etc.) in a user selected directory. Selecting Save Scene repeatedly will overwrite previously saved scene.
+
+### Save Scene As
+
+When you want to save scene without overwriting the last one saved, use this option and it will let you to select a different directory for saving, leaving previously saved scene intact.
+
+ 
+
+
+
