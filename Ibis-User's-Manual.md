@@ -79,7 +79,7 @@ Choosing this option will let you to remove all the objects currently on the sce
 
 ### Exit
 
-Quits the application instantly.## 
+Quits the application instantly.
 
 ## Settings Menu
 
