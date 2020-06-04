@@ -67,7 +67,7 @@ All the objects represented in _ibis_ application form a _scene_. This scene can
 
 ### Save Scene As
 
-When you want to save scene without overwriting the last one saved, use this option and it will let you to select a different directory for saving, leaving previously saved scene intact.
+When you want to save scene without overwriting the last one saved, use this option and it will let you to select a different directory for saving, leaving previously saved scene intact. After saving you will have in your directory objects present in the scene and file scene.xml containing scene properties.
 
 ### Load Scene
 
@@ -85,4 +85,26 @@ Quits the application instantly.
 
 This menu is used to control hardware configuration and to set paths to frequently used applications or directories.
 _ibis_ is communicating with external devices using Plus Server. The first thing to do is then setting the path to that server using option Preferences.
+
+![ibisSettingsMenu](https://user-images.githubusercontent.com/19712227/83803541-c506ce80-a67a-11ea-9e88-d8f899d8c2ea.png)    
+    Image 7. Settings Menu
+
+### IGSIO Config File
+
+Selection of the configuration file that describes tracking tools used in the scene.
+
+![ibisigsiosettings](https://user-images.githubusercontent.com/19712227/83804059-8e7d8380-a67b-11ea-8b0a-23bb084db92d.png)    
+    Image 8. IGSIO Configuration File
+
+Pull down list contains all the configurations file from the directory ~/.ibis/IbisConfig/PlusToolkit/IbisPlusConfigFiles.
+Select the one that corresponds to your tracking tools and click on Apply.
+You may check the box "Automatically start last config" if you want to use it in the next _ibis_ session.
+
+### IGSIO Settings
+![ibisigsiosettings1](https://user-images.githubusercontent.com/19712227/83804853-cc2edc00-a67c-11ea-828f-c079a584d5df.png)    
+    Image 9. IGSIO Settings
+
+_**Todo - describe settings, I have no idea what are they**_
+
+
 
