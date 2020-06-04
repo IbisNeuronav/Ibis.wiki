@@ -147,6 +147,40 @@ they will move together with Reference.
 12. Reset Planes - put all the planes in the initial position.
 13. Full screen - Expand selected view, the one with the red frame.
 
+## Plugins Menu
+
+This menu lists all the plugins configured in the process of building _ibis_.
+
+![ibisplugins](https://user-images.githubusercontent.com/19712227/83813197-ea033d80-a68a-11ea-9ae8-f19b09094885.png)   
+    Image 12. Plugins.
+
+To use one of the plugins select it on the list.
+
+
+## Help Menu
+
+![ibishelpmenu](https://user-images.githubusercontent.com/19712227/83813451-5a11c380-a68b-11ea-93e9-1a9169933f96.png)    
+    Image 13. Help
+
+The Help menu contains 2 items: "About" and "About Plugins".
+
+### About
+
+Shows application name and version.
+
+![ibisabout](https://user-images.githubusercontent.com/19712227/83813722-efad5300-a68b-11ea-8add-84e0ddec67b0.png)    
+    Image 14. About
+
+### About Plugins
+
+Shows all the _ibis_ plugins.
+
+![ibisaboutplugins](https://user-images.githubusercontent.com/19712227/83813908-529eea00-a68c-11ea-9960-d7cba8077266.png)    
+    Image 15. About Plugins.
+
+
+
+
 
 
 
