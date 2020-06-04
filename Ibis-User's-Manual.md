@@ -113,5 +113,9 @@ Selecting Preferences will present a dialog allowing the user to set PlusServer 
 ![ibispref](https://user-images.githubusercontent.com/19712227/83805384-cab1e380-a67d-11ea-8044-369353803c80.png)    
     Image 10. Preferences
 
-Clicking on "..." button will allow you to select a path or an executable in the filr browser.
+Clicking on "..." button will allow you to select a path or an executable in the file browser.
+
+## View Menu
+
+
 
