@@ -121,7 +121,7 @@ _**Todo - describe settings, I have no idea what are they**_
 Selecting Preferences will present a dialog allowing the user to set PlusServer executable, path to MINC tools directory, or any other path or executable file that has to be configured for _ibis_ to work.
 
 ![ibispref](https://user-images.githubusercontent.com/19712227/83805384-cab1e380-a67d-11ea-8044-369353803c80.png)    
-    Image 10. Preferences
+    Figure 10. Preferences
 
 Clicking on "..." button will allow you to select a path or an executable in the file browser.
 
