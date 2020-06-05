@@ -3,19 +3,19 @@
 In the manual we intend to describe the interface and give the user simple application examples.
 
 The application operates on graphic objects. Few types of them are used:
-1. Image Object, usually obtained by loading a MINC file. It is represented by 3 planes - Sagittal (X Plane) , Coronal (Y Plane)  and Transverse (Z Plane) as shown on Image 1.
-2. Polydata Object, usually a surface.
+1. Image Object, obtained by loading an image file (.mnc, .nii, .dcm, etc.). It is represented by 3 planes - Sagittal (X Plane) , Coronal (Y Plane)  and Transverse (Z Plane) as shown on Figure 1.
+2. Polydata Object, used to represent 3D structures, usually a surface or a mesh.
 3. Camera Object, represents a camera.
 4. US Acquisition Object - series of 2 dimensional Image Objects showing images acquired by doing a sweep with the US probe. 
 
 Together all the objects loaded or created in _ibis_ form a "scene".
 
 # Main Window
-When you launch **ibis**, the Main Window will pop up. The Image no. 1 shows that window with an object already in scene.
-Main Window consists of menu bar, toolbox, 4 views, and left side dock. Image no. 1 shows also an object added to the scene to help understand the GUI. This image is a "Reference" object. Text in red is there to describe the views and their orientation, it will not show in the application.
+When you launch **ibis**, the Main Window will pop up. Figure 1 shows an example of a Main Window with an object already in scene.
+Main Window consists of menu bar, toolbox, 4 views, and left side dock. Figure 1 shows also an object added to the scene to help understand the GUI. This image is a "Reference" object. Text in red is there to describe the views and their orientation, it will not show in the application.
 
 ![IbisMainWindowWithMRI](https://user-images.githubusercontent.com/19712227/81618956-7dac5b80-93b6-11ea-98e5-2cde23098399.png)
-    Image 1. Main Window
+    Figure 1. Main Window
 
 ## Toolbox Icons 
    
@@ -36,29 +36,29 @@ Main Window consists of menu bar, toolbox, 4 views, and left side dock. Image no
 
 ### File Menu
 ![ibisfilemenu](https://user-images.githubusercontent.com/19712227/81702610-85f9aa80-9439-11ea-8e53-7427c1d58dd9.png)    
-    Image 2. File Menu
+    Figure 2. File Menu
 
 File Menu lists the operations that can be done on files - opening, saving, etc.
 
 ### Open Files
 ![ibisOpenFile](https://user-images.githubusercontent.com/19712227/81707320-919ba000-943e-11ea-8198-17473b2518e5.png)     
-    Image 3. Open File Dialog
+    Figure 3. Open File Dialog
 
 Selecting  FIle Menu-> Open File will show the dialog above.  Clicking on "..." button will allow you to browse for the file.
 Drop down list shows all the possible objects that accept children. The default parent is the World Object. If you open a label image, you need to check the appropriate box.
 
 ### New Object
 ![ibisFMNewObj](https://user-images.githubusercontent.com/19712227/82356471-9bd71480-99d1-11ea-81be-a86bfb3feb7a.png)    
-    Image 4. New Object
+    Figure 4. New Object
 
 File Menu -> New Object will present you with the choice of object that you might create. Point Set will create an object that will allow you to select points using mouse. Generate Surface will show only if your currently selected object is an image and will let you create a corresponding surface that will show in 3D view. Landmark Registration object will create an object consisting of 2 points sets used to perform a rigid registration of the object in the world system. See [Landmark Registration](https://github.com/IbisNeuronav/Ibis/wiki/Landmark-Registration-in-ibis).
 
 ### Generate
 
 ![ibisFMgenerate](https://user-images.githubusercontent.com/19712227/82364049-bf538c80-99dc-11ea-8a0b-6acca4af8c1d.png)    
-    Image 5. Generate
+    Figure 5. Generate
 
-File Menu -> Generate will let you generate a surface of the label volume. It will be grayed if the selected object is not a label.
+File Menu -> Generate will let you generate a surface of the currently selected label volume. It will be grayed if the selected object is not a label.
 
 ### Export 
 
@@ -67,7 +67,7 @@ It is available only if the currently selected object can be exported to a file.
 ### Import
 
 ![ibisFMImport](https://user-images.githubusercontent.com/19712227/82365739-10fd1680-99df-11ea-9d5f-6edb946a34f2.png)    
-    Image 6. Import
+    Figure 6. Import
 
 Two types of objects can be imported - previously saved US Acquisition or Camera object.
 
@@ -94,17 +94,17 @@ Quits the application instantly.
 ## Settings Menu
 
 This menu is used to control hardware configuration and to set paths to frequently used applications or directories.
-_ibis_ is communicating with external devices using Plus Server. The first thing to do is then setting the path to that server using option Preferences.
+_ibis_ is communicating with external devices using [Plus Toolkit](https://plustoolkit.github.io/). The first thing to do is then setting the path to Plus Server using option Preferences.
 
 ![ibisSettingsMenu](https://user-images.githubusercontent.com/19712227/83803541-c506ce80-a67a-11ea-9e88-d8f899d8c2ea.png)    
-    Image 7. Settings Menu
+    Figure 7. Settings Menu
 
 ### IGSIO Config File
 
 Selection of the configuration file that describes tracking tools used in the scene.
 
 ![ibisigsiosettings](https://user-images.githubusercontent.com/19712227/83804059-8e7d8380-a67b-11ea-8b0a-23bb084db92d.png)    
-    Image 8. IGSIO Configuration File
+    Figure 8. IGSIO Configuration File
 
 Pull down list contains all the configurations file from the directory ~/.ibis/IbisConfig/PlusToolkit/IbisPlusConfigFiles.
 Select the one that corresponds to your tracking tools and click on Apply.
@@ -112,7 +112,7 @@ You may check the box "Automatically start last config" if you want to use it in
 
 ### IGSIO Settings
 ![ibisigsiosettings1](https://user-images.githubusercontent.com/19712227/83804853-cc2edc00-a67c-11ea-828f-c079a584d5df.png)    
-    Image 9. IGSIO Settings
+    Figure 9. IGSIO Settings
 
 _**Todo - describe settings, I have no idea what are they**_
 
@@ -127,11 +127,11 @@ Clicking on "..." button will allow you to select a path or an executable in the
 
 ## View Menu
 
-Lets look at the Image 1. It contains one image in the scene the Reference. All the actions in the View menu will place that object in a specific way on the scene. If there are other scene objects related to Reference (e.g. children objects)
+Lets look at the Figure 1. It contains one image in the scene the Reference. All the actions in the View menu will place that object in a specific way on the scene. If there are other scene objects related to Reference (e.g., children objects)
 they will move together with Reference. 
 
 ![ibisViewMenu](https://user-images.githubusercontent.com/19712227/83807963-e323fd00-a681-11ea-81e8-53cb8c1eac98.png)    
-    Image 11. View Menu
+    Figure 11. View Menu
 
 1. X Plane - show Sagittal plane in 3D view.
 2. Y Plane - show Coronal Plane in 3D view.
@@ -149,10 +149,10 @@ they will move together with Reference.
 
 ## Plugins Menu
 
-This menu lists all the plugins configured in the process of building _ibis_.
+This menu lists all the plugins that have been enabled during the process of building _ibis_.
 
 ![ibisplugins](https://user-images.githubusercontent.com/19712227/83813197-ea033d80-a68a-11ea-9ae8-f19b09094885.png)   
-    Image 12. Plugins.
+    Figure 12. Plugins.
 
 To use one of the plugins select it on the list.
 
@@ -160,7 +160,7 @@ To use one of the plugins select it on the list.
 ## Help Menu
 
 ![ibishelpmenu](https://user-images.githubusercontent.com/19712227/83813451-5a11c380-a68b-11ea-93e9-1a9169933f96.png)    
-    Image 13. Help
+    Figure 13. Help
 
 The Help menu contains 2 items: "About" and "About Plugins".
 
@@ -169,14 +169,14 @@ The Help menu contains 2 items: "About" and "About Plugins".
 Shows application name and version.
 
 ![ibisabout](https://user-images.githubusercontent.com/19712227/83813722-efad5300-a68b-11ea-8add-84e0ddec67b0.png)    
-    Image 14. About
+    Figure 14. About
 
 ### About Plugins
 
 Shows all the _ibis_ plugins.
 
 ![ibisaboutplugins](https://user-images.githubusercontent.com/19712227/83813908-529eea00-a68c-11ea-9960-d7cba8077266.png)    
-    Image 15. About Plugins.
+    Figure 15. About Plugins.
 
 
 
