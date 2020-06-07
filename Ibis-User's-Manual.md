@@ -24,12 +24,12 @@ Main Window consists of a menu bar, a toolbox, 4 views, and the left side dock. 
 3. Fit To Window - all 4 views.
 4. Expand Selected View - selected view has a red frame around, when expanded, the other views will be hidden.
 5. Reset Planes - all the planes will be moved to the initial position.
-6. View Front - place Reference facing the the camera.
-7. View Back - place Reference back to the camera.
-8. View Right - place Reference right side to the camera.
-9. View Left - place Reference left side to the camera.
-10. View Bottom - place Reference bottom to the camera.
-11. View T op - place Reference top to the camera.
+6. View Front - place the Reference facing the the camera.
+7. View Back - place the Reference back-side towards the camera.
+8. View Right - place the Reference right-side towards the camera.
+9. View Left - place the Reference left-side towards the camera.
+10. View Bottom - place the camera under the Reference.
+11. View Top - place the camera on top of the Reference.
 12. Cursor Position - shows cursor coordinates in image space. The orange cross over the object in all views represents the cursor.
 
 ## Menus and Related Actions
@@ -139,11 +139,11 @@ they will move together with Reference.
 4. View All Planes - show all 3 planes in 3D view.
 5. Hide All Planes - remove all planes from 3D view.
 6. View Front - place the Reference facing the the camera.
-7. View Back - place the Reference back to the camera.
-8. View Right - place the Reference right side to the camera.
-9. View Left - place the Reference left side to the camera.
-10. View Bottom - place the Reference under the camera.
-11. View Top - place the Reference on top of the camera.
+7. View Back - place the Reference back-side towards the camera.
+8. View Right - place the Reference right-side towards the camera.
+9. View Left - place the Reference left-side towards the camera.
+10. View Bottom - place the camera under the Reference.
+11. View Top - place the camera on top of the Reference.
 12. Reset Planes - put all the planes in the initial position.
 13. Full screen - Expand the selected view (the one with the red frame).
 
