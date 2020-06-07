@@ -1,8 +1,8 @@
 ## _Work in progress_.
 
-In the manual we intend to describe the interface and give the user simple application examples.
+The intention of this manual is to describe the IBIS interface and give the user examples of simple applications.
 
-The application operates on graphic objects. Few types of them are used:
+The application operates on graphic objects. These are the object types used:
 1. Image Object, obtained by loading an image file (.mnc, .nii, .dcm, etc.). It is represented by 3 planes - Sagittal (X Plane) , Coronal (Y Plane)  and Transverse (Z Plane) as shown on Figure 1.
 2. Polydata Object, used to represent 3D structures, usually a surface or a mesh.
 3. Camera Object, represents a camera.
@@ -12,7 +12,7 @@ Together all the objects loaded or created in _ibis_ form a "scene".
 
 # Main Window
 When you launch **ibis**, the Main Window will pop up. Figure 1 shows an example of a Main Window with an object already in scene.
-Main Window consists of menu bar, toolbox, 4 views, and left side dock. Figure 1 shows also an object added to the scene to help understand the GUI. This image is a "Reference" object. Text in red is there to describe the views and their orientation, it will not show in the application.
+Main Window consists of a menu bar, a toolbox, 4 views, and the left side dock. Figure 1 shows also an object added to the scene to help understand the GUI. This image is a "Reference" object. The text in red is there to describe the views and their orientation, it will not show in the application.
 
 ![IbisMainWindowWithMRI](https://user-images.githubusercontent.com/19712227/81618956-7dac5b80-93b6-11ea-98e5-2cde23098399.png)
     Figure 1. Main Window
