@@ -130,7 +130,7 @@ Clicking on "..." button will allow you to select a path or an executable in the
 Lets look at Figure 1 again. It contains one image in the scene - the Reference. All the actions in the View menu will place that object in a specific way on the scene. If there are other scene objects related to Reference (e.g., children objects)
 they will move together with Reference. 
 
-![ibisViewMenu](https://user-images.githubusercontent.com/19712227/83807963-e323fd00-a681-11ea-81e8-53cb8c1eac98.png)    
+![ibisviewmenu](https://user-images.githubusercontent.com/19712227/84052979-47dfa000-a97f-11ea-97c1-11612717cc66.png)    
     Figure 11. View Menu
 
 *  X Plane - show Sagittal plane in 3D view.
@@ -159,7 +159,7 @@ To use one of the plugins select it on the list.
 
 ## Help Menu
 
-![ibishelpmenu](https://user-images.githubusercontent.com/19712227/83813451-5a11c380-a68b-11ea-93e9-1a9169933f96.png)    
+![ibishelpmenu](https://user-images.githubusercontent.com/19712227/84052966-431aec00-a97f-11ea-9e3c-c4f6b2858e8b.png)    
     Figure 13. Help
 
 The Help menu contains 2 items: "About" and "About Plugins".
