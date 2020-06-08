@@ -178,6 +178,15 @@ Shows all the IBIS plugins.
 ![ibisaboutplugins](https://user-images.githubusercontent.com/19712227/83813908-529eea00-a68c-11ea-9960-d7cba8077266.png)    
     Figure 15. About Plugins.
 
+## Left Side Dock
+
+The left side dock describes elements of the scene.It consists of 3 parts:
+* Tracking tools and status.
+* List of objects in the scene.
+* Settings and parameters of the object selected on the list.
+
+
+
 
 
 
