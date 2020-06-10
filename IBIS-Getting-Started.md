@@ -207,6 +207,12 @@ The Objects Tree shows the hierarchy of objects in the scene. All the objects ar
 3. Add a transform to all children of the selected object.
 4. Add a transform as a parent of the selected object.
 
+### Object Settings
+
+This part of the left dock shows the settings and properties of the selected object.
+We will illustrate most of the possible settings.
+
+
 
 
 
