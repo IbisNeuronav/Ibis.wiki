@@ -212,7 +212,7 @@ The Objects Tree shows the hierarchy of objects in the scene. All the objects ar
 This part of the left dock shows the settings and properties of the selected object.
 We will show the Image Planes settings as an example.
 
-![ldimplanes](https://user-images.githubusercontent.com/19712227/84288783-a3409800-ab0f-11ea-99cf-737c32100e6f.png)    
+![ldimpl](https://user-images.githubusercontent.com/19712227/84290210-6675a080-ab11-11ea-87d8-5ff0be2b2f32.png)    
     Figure 18.
 
 Here you may decide which planes to show in the 3D view, set the interpolation type and slice thickness as well as configure the Image Mixer.
