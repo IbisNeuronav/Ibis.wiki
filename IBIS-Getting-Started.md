@@ -110,12 +110,6 @@ The pull down list contains all the configurations file from the directory ~/.ib
 Select the one that corresponds to your tracking tools and click on Apply.
 You may check the box "Automatically start last config" if you want to use it in the next IBIS session.
 
-### IGSIO Settings
-![ibisigsiosettings1](https://user-images.githubusercontent.com/19712227/83804853-cc2edc00-a67c-11ea-828f-c079a584d5df.png)    
-    Figure 9. IGSIO Settings
-
-_**Todo - describe settings, I have no idea what are they**_
-
 ### Preferences
 
 Selecting Preferences will present a dialog allowing the user to set the PlusServer executable, the path to the MINC tools directory, or any other path or executable file that has to be configured for IBIS to work.
