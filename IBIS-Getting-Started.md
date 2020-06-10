@@ -185,6 +185,17 @@ The left side dock describes elements of the scene.It consists of 3 parts:
 * List of objects in the scene.
 * Settings and parameters of the object selected on the list.
 
+### Tracking Tools and Status
+
+Placed on the top of the left dock, it shows the ist of tracked tools and their status.
+
+![tracksettings](https://user-images.githubusercontent.com/19712227/84268118-29031a00-aaf5-11ea-9418-4a5ffc02fbf4.png)    
+    Figure 16.
+Clicking the Navigation checkbox will allow you to see the current pointer position in all views.
+
+
+
+
 
 
 
