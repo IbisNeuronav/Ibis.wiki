@@ -1,14 +1,26 @@
-## _Work in progress_.
+_**Work in progress**_
+
+## Introduction
 
 The intention of this manual is to describe the IBIS interface and give the user examples of simple applications.
 
 The application operates on graphic objects. These are the object types used:
-*  Image Object, obtained by loading an image file (.mnc, .nii, .dcm, etc.). It is represented by 3 planes - Sagittal (X Plane) , Coronal (Y Plane)  and Transverse (Z Plane) as shown on Figure 1.
+*  Image Object, obtained by loading an image file (.mnc, .nii, .dcm, etc.). It is represented by 3 planes - Sagittal (X Plane) , Coronal (Y Plane)  and Transverse (Z Plane) as shown on Figure 1. 
 *  Polydata Object, used to represent 3D structures, usually a surface or a mesh.
 *  Camera Object, represents a camera.
 *  US Acquisition Object - series of 2 dimensional Image Objects showing images acquired by doing a sweep with the US probe. 
+* Points Object consisting of several points, each represented by a sphere in 3D view and a cross with a circle in 2D views.
 
-Together all the objects loaded or created in IBIS form a "scene".
+Additionally there are helper objects:## 
+* Generated Surface - a surface made from Image Object data.
+* Landmark Registration Object - used to perform a rigid registration, consists of 2 sets of points.
+
+There are also three system objects that can never be removed:
+* World Object - a direct or indirect parent of all the other objects.
+* Image Planes Object - an object used to represent Image Objects.
+* PRISM Volume Renderer - renders a volume of the selected object.
+
+Together all the objects loaded or created in IBIS form a "scene". If there are some Image Objects in the scene, one of them is called "Reference Object" and it is chosen by the user.
 
 # Main Window
 When you launch IBIS, the Main Window will pop up. Figure 1 shows an example of a Main Window with an object already in scene.
