@@ -191,7 +191,23 @@ Placed on the top of the left dock, it shows the ist of tracked tools and their 
 
 ![tracksettings](https://user-images.githubusercontent.com/19712227/84268118-29031a00-aaf5-11ea-9418-4a5ffc02fbf4.png)    
     Figure 16.
-Clicking the Navigation checkbox will allow you to see the current pointer position in all views.
+
+Clicking the "Navigation" checkbox will allow you to see the current pointer position in all views.
+Clicking the button "S" will show a snap shot of the transformation matrix  of the tool.
+
+### Objects Tree
+
+The Objects Tree shows the hierarchy of objects in the scene. All the objects are direct or indirect children of the World Object. You may manipulate user added objects changing their parents or removing them from the scene.
+
+![objlist](https://user-images.githubusercontent.com/19712227/84283542-1d215300-ab09-11ea-83a6-019bf87ba705.png)    
+    Figure 17.
+
+1. Delete the selected object.
+2. Add a transform as a child of the selected object.
+3. Add a transform to all children of the selected object.
+4. Add a transform as a parent of the selected object.
+
+
 
 
 
