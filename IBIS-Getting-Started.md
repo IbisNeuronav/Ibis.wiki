@@ -11,9 +11,9 @@ The application operates on graphic objects. These are the object types used:
 *  US Acquisition Object - series of 2 dimensional Image Objects showing images acquired by doing a sweep with the US probe. 
 * Points Object consisting of several points, each represented by a sphere in 3D view and a cross with a circle in 2D views.
 
-Additionally there are helper objects:## 
+Additionally there are helper objects:
 * Generated Surface - a surface made from Image Object data.
-* Landmark Registration Object - used to perform a rigid registration, consists of 2 sets of points.
+* Landmark Registration Object - used to perform a rigid registration, consists of 2 sets of points (see [Landmark Registration in ibis](Landmark-Registration-in-ibis)).
 
 There are also three system objects that can never be removed:
 * World Object - a direct or indirect parent of all the other objects.
