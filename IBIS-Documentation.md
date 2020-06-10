@@ -5,6 +5,7 @@
 
 # Users
 
+* [IBIS Getting Started](IBIS-Getting-Started)
 * [Landmark Registration in ibis](Landmark-Registration-in-ibis)
 
 # Contributing to Ibis
