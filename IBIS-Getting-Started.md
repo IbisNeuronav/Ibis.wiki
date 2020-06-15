@@ -20,7 +20,7 @@ There are also three system objects that can never be removed:
 * Image Planes Object - an object used to represent Image Objects.
 * PRISM Volume Renderer - renders a volume of the selected object.
 
-Together all the objects loaded or created in IBIS form a "scene". If there are some Image Objects in the scene, one of them is called "Reference Object" and it is chosen by the user.
+Together all the objects loaded or created in IBIS form a "scene". If there are some Image Objects in the scene, one of them is called "Reference Object" (just Reference later in the document) and it is chosen by the user. The Reference name is displayed in red on the list of objects in the left side dock. 
 
 # Main Window
 When you launch IBIS, the Main Window will pop up. Figure 1 shows an example of a Main Window with an object already in scene.
