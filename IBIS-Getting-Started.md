@@ -2,7 +2,8 @@ _**Work in progress**_
 
 ## Introduction
 
-The intention of this manual is to describe the IBIS interface and give the user examples of simple applications.
+The intention of this manual is to describe the IBIS interface and give the user examples of simple applications.    
+To get a general idea of some IBIS functionality see the short movie [Intraoperative Ultrasound with IBIS demo](http://nist.mni.mcgill.ca/?page_id=473)
 
 The application operates on graphic objects. These are the object types used:
 *  Image Object, obtained by loading an image file (.mnc, .nii, .dcm, etc.). It is represented by 3 planes - Sagittal (X Plane) , Coronal (Y Plane)  and Transverse (Z Plane) as shown on Figure 1. 
