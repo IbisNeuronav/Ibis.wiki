@@ -231,8 +231,14 @@ Start IBIS, you will get a Main Window as on Figure 19.
 ![MWbegin](https://user-images.githubusercontent.com/19712227/85049023-2b531d00-b162-11ea-802e-d83bb157ebac.png)    
     Figure 19.
 
-As there are no objects on the scene yet, you may play with World settings only and see how they change the the views.
+As there are no objects on the scene yet, you may play with World settings only and see how they change the views.
 We suggest setting the background color of all windows to different than black, Image Planes will show better later.
+
+![MWfred](https://user-images.githubusercontent.com/19712227/85051460-85a1ad00-b165-11ea-95f9-de87a52ddc21.png)    
+    Figure 20.
+
+![MWsurf](https://user-images.githubusercontent.com/19712227/85051545-a538d580-b165-11ea-8750-0521ac7caff5.png)    
+    Figure 21.
 
 
 
