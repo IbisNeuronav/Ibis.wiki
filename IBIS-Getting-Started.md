@@ -1,6 +1,6 @@
 _**Work in progress**_
 
-## Introduction
+#  Introduction
 
 The intention of this manual is to describe the IBIS interface and give the user examples of simple applications.    
 To get a general idea of some IBIS functionality see the short movie [Intraoperative Ultrasound with IBIS demo](http://nist.mni.mcgill.ca/?page_id=473)
@@ -223,6 +223,17 @@ We will show the Image Planes settings as an example.
     Figure 18.
 
 Here you may decide which planes to show in the 3D view, set the interpolation type and slice thickness as well as configure the Image Mixer.
+
+# Example 1 
+
+Start IBIS, you will get a Main Window as on Figure 19.
+
+![MWbegin](https://user-images.githubusercontent.com/19712227/85049023-2b531d00-b162-11ea-802e-d83bb157ebac.png)    
+    Figure 19.
+
+As there are no objects on the scene yet, you may play with World settings only and see how they change the the views.
+We suggest setting the background color of all windows to different than black, Image Planes will show better later.
+
 
 
 
