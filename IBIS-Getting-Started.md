@@ -226,6 +226,7 @@ Here you may decide which planes to show in the 3D view, set the interpolation t
 
 # Example 1 
 
+Clone the example repository [Ibis Example Data](https://github.com/IbisNeuronav/IbisExampleData.git).     
 Start IBIS, you will get a Main Window as on Figure 19.
 
 ![MWbegin](https://user-images.githubusercontent.com/19712227/85049023-2b531d00-b162-11ea-802e-d83bb157ebac.png)    
