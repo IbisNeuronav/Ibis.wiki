@@ -226,17 +226,29 @@ Here you may decide which planes to show in the 3D view, set the interpolation t
 
 # Example 1 
 
-Clone the example repository [Ibis Example Data](https://github.com/IbisNeuronav/IbisExampleData.git).     
+Clone the example repository [Ibis Example Data](https://github.com/IbisNeuronav/IbisExampleData.git) into IbisExampleData directory.     
 Start IBIS, you will get a Main Window as on Figure 19.
 
 ![MWbegin](https://user-images.githubusercontent.com/19712227/85049023-2b531d00-b162-11ea-802e-d83bb157ebac.png)    
     Figure 19.
 
 As there are no objects on the scene yet, you may play with World settings only and see how they change the views.
-We suggest setting the background color of all windows to different than black, Image Planes will show better later.
+We suggest setting the background color of all windows to different than black, Image Planes will show better later. Notice, that currently selected view has a red frame around.    
+    
+Go to File -> Open File, click browse button "..." and find fred.mnc from IbisExampleData directory. Click OK. You just created an Image Object which shows in all views, see Figure 20.
 
 ![MWfred](https://user-images.githubusercontent.com/19712227/85051460-85a1ad00-b165-11ea-95f9-de87a52ddc21.png)    
     Figure 20.
+
+As there is only one Image on the scene, it automatically becomes Reference. It's name is displayed in red on the object list in the left panel.    
+You may now check how other controls in the Main Window are changing the views. Select Image Planes and show and hide image planes in 3D view. Show all planes in 3D and then try standard views from the tool box. 
+    
+Click on one of the 2D views, and keeping left mouse button pressed move the cursor around, see how the image is changing in other views. Pressing left button and moving mouse in 3D view will rotate the image.     
+Pressing the right button and moving the mouse up and down will zoom the image up or down.     
+In 3D view hold control and click on one of the planes, moving the mouse will move the plain.    
+
+When you select an object from the object list, it's settings are shown in the left side panel. The settings may consist of few tabs. In the case of Image Object you get three tabs - Properties, Volume and Transform.
+
 
 ![MWsurf](https://user-images.githubusercontent.com/19712227/85051545-a538d580-b165-11ea-8750-0521ac7caff5.png)    
     Figure 21.
