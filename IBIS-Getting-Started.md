@@ -12,7 +12,7 @@ The application operates on graphic objects. These are the object types used:
 *  US Acquisition Object - series of 2 dimensional Image Objects showing images acquired by doing a sweep with the US probe. 
 * Points Object consisting of several points, each represented by a sphere in 3D view and a cross with a circle in 2D views.
 
-Additionally there are helper objects:
+There are two additional objects:
 * Generated Surface - a surface made from Image Object data.
 * Landmark Registration Object - used to perform a rigid registration, consists of 2 sets of points. (See [Landmark Registration](https://github.com/IbisNeuronav/Ibis/wiki/Landmark-Registration-in-ibis).)
 
@@ -249,6 +249,7 @@ In 3D view hold control and click on one of the planes, moving the mouse will mo
 
 When you select an object from the object list, it's settings are shown in the left side panel. The settings may consist of few tabs. In the case of Image Object you get three tabs - Properties, Volume and Transform.
 
+We may now generate a surface of the object. Select fred.mnc on the object list. Go to File menu -> New Object -> Contour Surface. You will see a new object on the object list with its settings in the left panel and you will see a surface in the 3D view. Open the tab "Surface". You will see a histogram of the image data and using the slider at the bottom you may find the best contour value to create the surface. Figure 21.
 
 ![MWsurf](https://user-images.githubusercontent.com/19712227/85051545-a538d580-b165-11ea-8750-0521ac7caff5.png)    
     Figure 21.
