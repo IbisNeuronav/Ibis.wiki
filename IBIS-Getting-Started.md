@@ -260,10 +260,15 @@ We may now prepare the registration of the Reference. To learn more about regist
 ![ibisreg1](https://user-images.githubusercontent.com/19712227/86933878-0c183180-c109-11ea-980e-ef2c45321204.png)   
     Figure 22.
  
-The information about points coordinates may be found in "Details". As we still have only one set of points neither Fiducial Registration Error (FRE) nor Root Mean Square (RMS) can be computed.Now we would have to acquire the second set of points using a tracked pointer. For the purpose of the tutorial, we will instead import one of the previously acquired set of points. Click on "Import", then on Register. You will see that the image in 3D is now placed in the world coordinates system and FRE and RMS are displayed. See Figure 23.
+As we still have only one set of points neither Fiducial Registration Error (FRE) nor Root Mean Square (RMS) can be computed. Now we would have to acquire the second set of points using a tracked pointer. For the purpose of the tutorial, we will instead import one of the previously acquired set of points. Click on "Import", then on Register. You will see that the image in 3D is now placed in the world coordinates system and FRE and RMS are displayed. See Figure 23.
 
 ![ibisreg2](https://user-images.githubusercontent.com/19712227/86937485-4daadb80-c10d-11ea-9fb9-710ff019cd55.png)    
    Figure 23.
+
+The information about points coordinates may be found in "Details", Figure 24. Tag size will change the size of the point in 3D view.
+
+![ibisregdetails](https://user-images.githubusercontent.com/19712227/86939939-315c6e00-c110-11ea-9647-3b543e5f5a29.png)    
+    Figure 24. 
 
 
 
