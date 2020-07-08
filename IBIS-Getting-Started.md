@@ -249,10 +249,25 @@ In 3D view hold control and click on one of the planes, moving the mouse will mo
 
 When you select an object from the object list, it's settings are shown in the left side panel. The settings may consist of few tabs. In the case of Image Object you get three tabs - Properties, Volume and Transform.
 
-We may now generate a surface of the object. Select fred.mnc on the object list. Go to File menu -> New Object -> Contour Surface. You will see a new object on the object list with its settings in the left panel and you will see a surface in the 3D view. Open the tab "Surface". You will see a histogram of the image data and using the slider at the bottom you may find the best contour value to create the surface. Figure 21.
+We may now generate a surface of the object. Select fred.mnc on the object list. Select File -> New Object -> Contour Surface. You will see a new object on the object list with its settings in the left panel and you will see a surface in the 3D view. Open the tab "Surface". You will see a histogram of the image data and using the slider at the bottom you may find the best contour value to create the surface. Click on "Apply" to update the surface, see Figure 21.
 
-![MWsurf](https://user-images.githubusercontent.com/19712227/85051545-a538d580-b165-11ea-8750-0521ac7caff5.png)    
+![ibissurf](https://user-images.githubusercontent.com/19712227/86931676-5fd54b80-c106-11ea-9597-a6be6ca6ef39.png)   
     Figure 21.
+
+We may now prepare the registration of the Reference. To learn more about registration in IBIS see [Landmark Registration](https://github.com/IbisNeuronav/Ibis/wiki/Landmark-Registration-in-ibis). Select File -> New Object -> Landmark Registration Object.
+"Landmark Registration" will appear on the object list. Click on fred.mnc and holding left mouse button pressed move fred.mnc on top of Landmark Registration; fred.mnc is now a child of Landmark Registration Object and any transform applied to the latter object will be apply to it. Using Shift + left mouse button select few points either on the surface or on Reference in 2D views.  See Figure 22.
+
+![ibisreg1](https://user-images.githubusercontent.com/19712227/86933878-0c183180-c109-11ea-980e-ef2c45321204.png)   
+    Figure 22.
+ 
+The information about points coordinates may be found in "Details". As we still have only one set of points neither Fiducial Registration Error (FRE) nor Root Mean Square (RMS) can be computed.Now we would have to acquire the second set of points using a tracked pointer. For the purpose of the tutorial, we will instead import one of the previously acquired set of points. Click on "Import", then on Register. You will see that the image in 3D is now placed in the world coordinates system and FRE and RMS are displayed. See Figure 23.
+
+![ibisreg2](https://user-images.githubusercontent.com/19712227/86937485-4daadb80-c10d-11ea-9fb9-710ff019cd55.png)    
+   Figure 23.
+
+
+
+
 
 
 
