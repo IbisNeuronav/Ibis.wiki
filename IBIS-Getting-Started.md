@@ -204,7 +204,7 @@ Clicking the button "S" will show a snap shot of the transformation matrix  of t
 
 ### Objects Tree
 
-The Objects Tree shows the hierarchy of objects in the scene. All the objects are direct or indirect children of the World Object. You may manipulate user added objects changing their parents or removing them from the scene.
+The Objects Tree shows the hierarchy of objects in the scene. All the objects are direct or indirect children of the World Object. You may manipulate user added objects changing their parents or removing them from the scene. Right mouse button click on an object may pop up a context menu which depends on the type of the selected object. Left mouse button click on the checkbox on the left side of the object will hide or show the object in views. Double click on the object name will allow you to change its name.
 
 ![objlist](https://user-images.githubusercontent.com/19712227/84283542-1d215300-ab09-11ea-83a6-019bf87ba705.png)    
     Figure 17.
@@ -254,6 +254,11 @@ We may now generate a surface of the object. Select fred.mnc on the object list.
 ![ibissurf](https://user-images.githubusercontent.com/19712227/86931676-5fd54b80-c106-11ea-9597-a6be6ca6ef39.png)   
     Figure 21.
 
+Click File ->Save Scene and follow the instructions.
+
+# Example 2
+
+Click on File -> Load Scene. Find the directory where the scene was saved in Example 1. Click on  scene.xml.
 We may now prepare the registration of the Reference. To learn more about registration in IBIS see [Landmark Registration](https://github.com/IbisNeuronav/Ibis/wiki/Landmark-Registration-in-ibis). Select File -> New Object -> Landmark Registration Object.
 "Landmark Registration" will appear on the object list. Click on fred.mnc and holding left mouse button pressed move fred.mnc on top of Landmark Registration; fred.mnc is now a child of Landmark Registration Object and any transform applied to the latter object will be apply to it. Using Shift + left mouse button select few points either on the surface or on Reference in 2D views.  See Figure 22.
 
@@ -270,7 +275,7 @@ The information about points coordinates may be found in "Details", Figure 24. T
 ![ibisregdetails](https://user-images.githubusercontent.com/19712227/86939939-315c6e00-c110-11ea-9647-3b543e5f5a29.png)    
     Figure 24. 
 
-
+Clicking now on File ->Save Scene will overwrite the previously saved scene. If you don't want to do it select File ->Save Scene As and follow the instructions.
 
 
 
