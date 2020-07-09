@@ -1,5 +1,3 @@
-_**Work in progress**_
-
 #  Introduction
 
 The intention of this manual is to describe the IBIS interface and give the user examples of simple applications.    
