@@ -23,8 +23,10 @@ Optionally, you can also install package `cmake-qt-gui` to facilitate configurat
 
 To enable plugins that require OpenCL for GPU computing, install the following extra packages: `ocl-icd-libopencl1 ocl-icd-opencl-dev opencl-headers nvidia-cuda-dev`
 
-PointGrey has not released a driver for Ubuntu 18.04 so the cameras are not yet supported.
-  
+PointGrey has not released a driver for Ubuntu 18.04 so the cameras are not yet supported.   
+
+Qt version released with Ubuntu 18.04 is 5.9, but IBIS supports Qt 5.12 also.
+
 ### Ubuntu 16.04
 
 Download and install Qt 5.9 from <https://www.qt.io/download-open-source/>. Ibis doesn't build anymore with the default version of Qt distributed with Ubuntu 16.04 (Qt 5.5.1). 
