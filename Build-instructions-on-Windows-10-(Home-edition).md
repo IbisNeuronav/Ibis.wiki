@@ -20,7 +20,9 @@ On Windows 10 Home edition, Ibis requires the following dependencies:
 
 CMake, OpenCL, Qt version 5.12.9, and a C++ compiler such as Microsoft Visual Studio 2019. 
 
-A manual on how to install OpenCL on Windows can be found here: https://streamhpc.com/blog/2015-03-16/how-to-install-opencl-on-windows/ . Additionally, make sure to restart the computer so that OpenCL is recognized by the system.
+A manual on how to install OpenCL on Windows can be found here:    
+ https://streamhpc.com/blog/2015-03-16/how-to-install-opencl-on-windows/     
+Additionally, make sure to restart the computer so that OpenCL is recognized by the system.
 
 # Building
 
@@ -44,7 +46,6 @@ In order to do it:
 Set the variable CMAKE_CONFIGURATION_TYPES to the desired type. For example,  "Debug".
 
 Once compiled, the Ibis executable file can be found in the directory    
-\<basedir\>/build/Ibis/Ibis/Debug/ibis.exe
-
+\<basedir\>/build/Ibis/Ibis/Debug/ibis.exe.
 
 
