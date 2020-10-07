@@ -13,6 +13,10 @@ For every official release of IBIS, a branch called `release-x.y` is created whe
 
 ## Installing dependencies 
 
+### Ubuntu 20.04
+
+Ibis is not yet supported. Build may be done as on Ubuntu 18.04, but using gcc-7.5. No testing has been done.
+
 ### Ubuntu 18.04
 
 Install mandatory dependencies:
@@ -21,7 +25,7 @@ Install mandatory dependencies:
 
 Optionally, you can also install package `cmake-qt-gui` to facilitate configuration.
 
-To enable plugins that require OpenCL for GPU computing, install the following extra packages: `ocl-icd-libopencl1 ocl-icd-opencl-dev opencl-headers nvidia-cuda-dev`
+OpenCL is mandatory for GPU computing, install the following extra packages: `ocl-icd-libopencl1 ocl-icd-opencl-dev opencl-headers nvidia-cuda-dev`
 
 PointGrey has not released a driver for Ubuntu 18.04 so the cameras are not yet supported.   
 
