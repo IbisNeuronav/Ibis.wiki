@@ -21,6 +21,19 @@ Qt (pronounced “cute”) is a software to develop GUIs (like that of IBIS) and
 5. Download Qt 5.12.9, unless more recent versions have been successfully tested with Ibis. Selecting components: 
 ![image](https://user-images.githubusercontent.com/19712227/98265126-b76db180-1f56-11eb-9097-d594bb982416.png)    
 Figure 2.
+6. This process installs Qt in /Users/username/Qt (unless otherwise specified).
+
+# Building Ibis
+
+1. Make a directory to keep the source code (and builds). This directory is referred to below as basedir. In terminal, navigate to the desired folder (cd folder_name). Create a new directory (mkdir  basedir). 
+
+2. In directory basedir, clone the Ibis repository into a directory named “src” (git clone https://github.com/IbisNeuronav/Ibis.git src)
+
+3. Make a directory for the build (mkdir build).
+
+4. So far, the Ibis source code is downloaded in src and a directory for the build is created. The basedir directory (called “ibis” here) should look like this: 
+![image](https://user-images.githubusercontent.com/19712227/98265529-2f3bdc00-1f57-11eb-8dbf-7ce40bc09d92.png)    
+Figure 3.
 
 
 
