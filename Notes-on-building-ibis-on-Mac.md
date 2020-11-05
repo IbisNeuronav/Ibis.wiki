@@ -54,6 +54,23 @@ Figure 5.
 ![image](https://user-images.githubusercontent.com/19712227/98266270-18e25000-1f58-11eb-8e45-d17e313e21de.png)    
 Figure 6.
 
+9. Now, there should no longer be any red values. The configuration we just did is stored in the build folder (CMakeCache.txt). You will notice that this folder is now populated. 
+
+![image](https://user-images.githubusercontent.com/19712227/98266514-6bbc0780-1f58-11eb-87bc-c628cda477c1.png)    
+Figure 7.
+
+![image](https://user-images.githubusercontent.com/19712227/98266613-84c4b880-1f58-11eb-93f7-cb797ced62d7.png)    
+Figure 8.
+
+10. Next, press Generate (beside Configure) to generate a makefile. The makefile will appear in the build folder. 
+
+![image](https://user-images.githubusercontent.com/19712227/98266768-ab82ef00-1f58-11eb-9d1e-a0713a7f9706.png)    
+Figure 9.
+
+![image](https://user-images.githubusercontent.com/19712227/98266852-c48ba000-1f58-11eb-9260-6984e7e988a8.png)    
+Figure 10.
+
+
 
 
 
