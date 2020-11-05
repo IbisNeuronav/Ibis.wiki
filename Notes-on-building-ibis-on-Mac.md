@@ -49,6 +49,11 @@ Figure 4.
 ![image](https://user-images.githubusercontent.com/19712227/98266067-dae52c00-1f57-11eb-873e-51bd5f736e5e.png)    
 Figure 5.
 
+8. Press Configure again. Now, CMake should look something like the figure below. You have the option to build Elastix and OpenCV. These may be required to use some Ibis plug-ins, but are not required for basic functionality. Check the boxes if you want them built. Press Configure again.
+
+![image](https://user-images.githubusercontent.com/19712227/98266270-18e25000-1f58-11eb-8e45-d17e313e21de.png)    
+Figure 6.
+
 
 
 
