@@ -30,6 +30,14 @@ Figure 2.
 1. Make a directory to keep the source code (and builds). This directory is referred to below as basedir. In terminal, navigate to the desired folder (cd folder_name). Create a new directory (mkdir  basedir). 
 
 2. In directory basedir, clone the Ibis repository into a directory named “src” (git clone https://github.com/IbisNeuronav/Ibis.git src)
+You should work from a forked repository
+
+Configure: [fork](https://docs.github.com/en/github/collaborating-with-issues-and-pull-requests/configuring-a-remote-for-a-fork)
+
+Fetch [upstream](https://docs.github.com/en/github/collaborating-with-issues-and-pull-requests/syncing-a-fork)
+
+Useful link (fetch upstream + git push origin master): 
+[example](https://stackoverflow.com/questions/7244321/how-do-i-update-a-github-forked-repository)
 
 3. Make a directory for the build (mkdir build).
 
@@ -70,6 +78,32 @@ Figure 9.
 ![image](https://user-images.githubusercontent.com/19712227/98266852-c48ba000-1f58-11eb-9260-6984e7e988a8.png)    
 Figure 10.
 
+11. Now, in Terminal, navigate to the build folder (cd basedir/build). Once there, use the “make” Linux/Unix command by simply typing “make” (make -j# will be faster, # is number of jobs to run simultaneously – eg. make -j3). This will begin the SuperBuild process.  In the Terminal window, you should see a constant stream of downloads and installs. 
+
+Note that (currently) an error occurs before the SuperBuild finishes. This is reported as an issue (#348) on the Ibis GitHub page. Despite the error, Ibis works as intended. 
+
+![image](https://user-images.githubusercontent.com/19712227/98267088-fd2b7980-1f58-11eb-8893-018e066c5131.png)    
+Figure 11.
+
+Once the SuperBuild finishes, Ibis is built! You will notice the dependencies are also built in basedir/build/IbisDeps. The Ibis application is located in basedir/build/Ibis/Ibis. 
+
+![image](https://user-images.githubusercontent.com/19712227/98267252-29df9100-1f59-11eb-8167-f3ff6cd07312.png)    
+Figure 12.
+
+You may look at the [Getting Started guide](https://github.com/IbisNeuronav/Ibis/wiki/IBIS-Getting-Started).
+
+
+
+# Qt Creator
+
+When installing Qt5.12, the IDE Qt Creator was also installed. Ibis can be open, built and run from Qt Creator. 
+
+Open Qt Creator (found in /Users/username/Qt/). 
+
+![image](https://user-images.githubusercontent.com/19712227/98267559-86db4700-1f59-11eb-965b-bc6a5e15973f.png)    
+Figure 13.
+
+In the projects tab, open the CMakeLists.txt file (basedir/src/CMakeLists.txt). After this, you can import the existing build ((basedir/build/Ibis). From here, you can edit and debug the code. 
 
 
 
