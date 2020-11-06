@@ -1,6 +1,6 @@
 #  Introduction
 
-The intention of this manual is to describe the IBIS interface and give the user examples of simple applications.    
+The intention of this manual is to describe the IBIS interface and to give the user examples of simple applications.    
 To get a general idea of some IBIS functionality see the short movie [Intraoperative Ultrasound with IBIS demo](http://nist.mni.mcgill.ca/?page_id=473)
 
 The application operates on graphic objects. These are the object types used:
@@ -19,7 +19,7 @@ There are also three system objects that can never be removed:
 * Image Planes Object - an object used to represent Image Objects.
 * PRISM Volume Renderer - renders a volume of the selected object.
 
-Together all the objects loaded or created in IBIS form a "scene". If there are some Image Objects in the scene, one of them is called "Reference Object" (just Reference later in the document) and it is chosen by the user. The Reference name is displayed in red on the list of objects in the left side dock. 
+Together, all the objects loaded or created in IBIS form a "scene". If there are some Image Objects in the scene, one of them is called "Reference Object" (referred to just as Reference later in the document) and it is chosen by the user. The Reference name is displayed in red in the list of objects on the left-side dock. 
 
 # Main Window
 When you launch IBIS, the Main Window will pop up. Figure 1 shows an example of a Main Window with an object already in scene.
@@ -35,12 +35,12 @@ Main Window consists of a menu bar, a toolbox, 4 views, and the left side dock. 
 3. Fit To Window - all 4 views.
 4. Expand Selected View - selected view has a red frame around, when expanded, the other views will be hidden.
 5. Reset Planes - all the planes will be moved to the initial position.
-6. View Front - place the Reference facing the the camera.
-7. View Back - place the Reference back-side towards the camera.
-8. View Right - place the Reference right-side towards the camera.
-9. View Left - place the Reference left-side towards the camera.
+6. View Front - view the front of the Reference.
+7. View Back - view the back of the Reference.
+8. View Right - view the right-side of the Reference.
+9. View Left - view the left-side of the Reference.
 10. View Bottom - place the camera under the Reference.
-11. View Top - place the camera on top of the Reference.
+11. View Top - place the camera above the Reference.
 12. Cursor Position - shows cursor coordinates in image space. The orange cross over the object in all views represents the cursor.
 
 ## Menus and Related Actions
@@ -62,14 +62,14 @@ A drop down list shows all the possible objects that accept children. The defaul
 ![ibisFMNewObj](https://user-images.githubusercontent.com/19712227/82356471-9bd71480-99d1-11ea-81be-a86bfb3feb7a.png)    
     Figure 4. New Object
 
-File Menu -> New Object, will present you with a choice of object to create. Point Set will create an object that allows you to select points using mouse. Generate Surface will show only if your currently selected object is an image and will let you create a corresponding surface that will show in 3D view. A Landmark Registration object will create an object consisting of 2 point sets used to perform a rigid registration of the object in the world system. See [Landmark Registration](https://github.com/IbisNeuronav/Ibis/wiki/Landmark-Registration-in-ibis).
+File Menu -> New Object, will present you with a choice of object to create. Point Set will create an object that allows you to select points using mouse. Generate Surface will show only if your currently selected object is an image and will let you create a corresponding surface that will show a 3D view. A Landmark Registration object will create an object consisting of 2 point sets used to perform a rigid registration of the object in the world system. See [Landmark Registration](https://github.com/IbisNeuronav/Ibis/wiki/Landmark-Registration-in-ibis).
 
 ### Generate
 
 ![ibisFMgenerate](https://user-images.githubusercontent.com/19712227/82364049-bf538c80-99dc-11ea-8a0b-6acca4af8c1d.png)    
     Figure 5. Generate
 
-File Menu -> Generate, will let you generate a surface of the currently selected label volume. It will be grayed if the selected object is not a label.
+File Menu -> Generate, will let you generate a surface of the currently selected label volume. It will be grayed-out if the selected object is not a label.
 
 ### Export 
 
@@ -88,11 +88,11 @@ All the objects represented in IBIS application form a _scene_. This scene can b
 
 ### Save Scene As
 
-Use this option when you want to save a scene without overwriting the last one saved. It will let you select a different directory for saving, leaving the previously saved scene intact.
+Use this option when you want to save a scene without overwriting the last one saved. It provides the option to select a different directory for saving, leaving the previously saved scene intact.
 
 ### Load Scene
 
-Use this option to load a previously saved scene. Select scene.xml file when prompted. If you have any object already on the scene, you will be asked to confirm removal of that object.
+Use this option to load a previously saved scene. Select scene.xml file when prompted. If there are any objects already in the scene, you will be asked to confirm removal of that object.
 
 ### New Scene
 
@@ -143,12 +143,12 @@ they will move together with Reference.
 *  Z Plane - show Transverse plane in 3D view.
 *  View All Planes - show all 3 planes in 3D view.
 *  Hide All Planes - remove all planes from 3D view.
-*  View Front - place the Reference facing the the camera.
-*  View Back - place the Reference back-side towards the camera.
-*  View Right - place the Reference right-side towards the camera.
-*  View Left - place the Reference left-side towards the camera.
+*  View Front - view the front of the Reference.
+*  View Back - view the back of the Reference.
+*  View Right - view the right-side of the Reference.
+*  View Left - view the left-side of the Reference.
 *  View Bottom - place the camera under the Reference.
-*  View Top - place the camera on top of the Reference.
+*  View Top - place the camera above the Reference.
 *  Reset Planes - put all the planes in the initial position.
 *  Full screen - Expand the selected view (the one with the red frame).
 
@@ -185,14 +185,14 @@ Shows all the IBIS plugins.
 
 ## Left Side Dock
 
-The left side dock describes elements of the scene.It consists of 3 parts:
-* Tracking tools and status.
-* List of objects in the scene.
-* Settings and parameters of the object selected on the list.
+The left side dock describes elements of the scene. It consists of 3 parts:
+* Tracking tools and their status.
+* A list of objects in the scene.
+* Settings and parameters of the object selected in the list.
 
 ### Tracking Tools and Status
 
-Placed on the top of the left dock, it shows the ist of tracked tools and their status.
+Placed on the top of the left dock, it shows the i-st of tracked tools and their status.
 
 ![tracksettings](https://user-images.githubusercontent.com/19712227/84268118-29031a00-aaf5-11ea-9418-4a5ffc02fbf4.png)    
     Figure 16.
@@ -202,7 +202,7 @@ Clicking the button "S" will show a snap shot of the transformation matrix  of t
 
 ### Objects Tree
 
-The Objects Tree shows the hierarchy of objects in the scene. All the objects are direct or indirect children of the World Object. You may manipulate user added objects changing their parents or removing them from the scene. Right mouse button click on an object may pop up a context menu which depends on the type of the selected object. Left mouse button click on the checkbox on the left side of the object will hide or show the object in views. Double click on the object name will allow you to change its name.
+The Objects Tree shows the hierarchy of objects in the scene. All the objects are either direct, or indirect children, of the World Object. You may manipulate user added objects changing their parents or removing them from the scene. Right-clicking on an object may pop up a context menu, this depends on the type of the selected object. Left-clicking on the checkbox on the left side of the object will hide or show the object in view. Double clicking on the object name will allow you to change its name.
 
 ![objlist](https://user-images.githubusercontent.com/19712227/84283542-1d215300-ab09-11ea-83a6-019bf87ba705.png)    
     Figure 17.
@@ -238,12 +238,12 @@ Go to File -> Open File, click browse button "..." and find fred.mnc from IbisEx
 ![MWfred](https://user-images.githubusercontent.com/19712227/85051460-85a1ad00-b165-11ea-95f9-de87a52ddc21.png)    
     Figure 20.
 
-As there is only one Image on the scene, it automatically becomes Reference. It's name is displayed in red on the object list in the left panel.    
+As there is only one Image on the scene, it automatically becomes the Reference. It's name is displayed in red on the object list in the left panel.    
 You may now check how other controls in the Main Window are changing the views. Select Image Planes and show and hide image planes in 3D view. Show all planes in 3D and then try standard views from the tool box. 
     
-Click on one of the 2D views, and keeping left mouse button pressed move the cursor around, see how the image is changing in other views. Pressing left button and moving mouse in 3D view will rotate the image.     
+Click on one of the 2D views, while keeping the left mouse button pressed, move the cursor around to see how the image is changed in other views. Pressing the left button and moving mouse in the 3D view will rotate the image.     
 Pressing the right button and moving the mouse up and down will zoom the image up or down.     
-In 3D view hold control and click on one of the planes, moving the mouse will move the plain.    
+In the 3D view hold control and click on one of the planes, moving the mouse will move the plain.    
 
 When you select an object from the object list, it's settings are shown in the left side panel. The settings may consist of few tabs. In the case of Image Object you get three tabs - Properties, Volume and Transform.
 
