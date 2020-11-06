@@ -192,7 +192,7 @@ The left side dock describes elements of the scene. It consists of 3 parts:
 
 ### Tracking Tools and Status
 
-Placed on the top of the left dock, it shows the i-st of tracked tools and their status.
+Placed on the top of the left dock, it shows the list of tracked tools and their status.
 
 ![tracksettings](https://user-images.githubusercontent.com/19712227/84268118-29031a00-aaf5-11ea-9418-4a5ffc02fbf4.png)    
     Figure 16.
