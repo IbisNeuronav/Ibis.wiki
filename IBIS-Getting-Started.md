@@ -233,7 +233,7 @@ Start IBIS, you will get a Main Window as on Figure 19.
 As there are no objects on the scene yet, you may play with World settings only and see how they change the views.
 We suggest setting the background color of all windows to different than black, Image Planes will show better later. Notice, that currently selected view has a red frame around.    
     
-Go to File -> Open File, click browse button "..." and find fred.mnc from IbisExampleData directory. Click OK. You just created an Image Object which shows in all views, see Figure 20.
+Go to File -> Open File, click browse button "..." and find fred.mnc from IbisExampleData/IbisGettingStarted directory. Click OK. You just created an Image Object which shows in all views, see Figure 20.
 
 ![MWfred](https://user-images.githubusercontent.com/19712227/85051460-85a1ad00-b165-11ea-95f9-de87a52ddc21.png)    
     Figure 20.
@@ -276,7 +276,8 @@ The information about points coordinates may be found in "Details", Figure 24. T
 Clicking now on File ->Save Scene will overwrite the previously saved scene. If you don't want to do it select File ->Save Scene As and follow the instructions.
 
 
-
+# Other Examples
+Directory IbisxampleData contains some more advanced scenes. BrainScene shows brain data together with a US acquisition and a volume reconstrucrted from that acquisition. Spine scene shows spine data and acquisition.
 
 
 
