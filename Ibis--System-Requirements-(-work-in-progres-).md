@@ -8,10 +8,10 @@ IBIS can easily be compiled for all major operating systems (Linux, OSX, Windows
 CMake cross-platform build program. The required version of external dependencies like ITK, VTK and OpenCV is
 automatically downloaded and compiled as part of the build process. [1]
 
-## The system requirements for IBIS include:
+## IBIS suggested setup:
 
 - Windows 10 64bit, MacOS  > 10.6, or Ubuntu 20.04
-- 4GB of memory
+- at least 4GB of memory 
 - recommended dedicated graphics with at least 1GB or memory required only if you need registration and volume reconstruction
 - multi-core or multi-CPU setup useful
 
