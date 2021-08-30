@@ -37,7 +37,7 @@ systems or surgical microscopes.
 
 ## Ubuntu 20.04 and MacOS 
 
-PlusToolkit has very limited number of hardware drivers for these operating system. Still IBIS can be used to prepare data before going to the operating room and to make a post-operational review.
+PlusToolkit has a very limited number of hardware drivers for these operating system. Still IBIS can be used to prepare data before going to the operating room and to make a post-operational review.
  
 
 
