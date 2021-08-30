@@ -47,8 +47,7 @@ The easiest way to build IBIS from scratch is to use the SuperBuild mechanism wh
 
 ### Windows 10
 
-You may find detailed instructions in the [Build instructions Windows 10](https://github.com/IbisNeuronav/Ibis/wiki/Build-instructions----Windows-10)
-
+You may find detailed instructions in the [Build instructions Windows 10](https://github.com/IbisNeuronav/Ibis/wiki/Build-instructions--Windows-10)
 ###  Ubuntu 20.04 
 
 On Ubuntu, cmake should be able to find Qt5 if it is installed through the standard package manager. On macOS, where Qt is typically installed in the home folder, you might need to tell cmake where Qt5 is located:  
