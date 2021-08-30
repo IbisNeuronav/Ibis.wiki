@@ -47,7 +47,7 @@ The easiest way to build IBIS from scratch is to use the SuperBuild mechanism wh
 
 ### Windows 10
 
-You may find detailed instructions in the [Build instructions on Windows 10 (Home edition)](https://github.com/IbisNeuronav/Ibis/wiki/Build-instructions-on-Windows-10-(Home-edition))
+You may find detailed instructions in the [Build instructions Windows 10](https://github.com/IbisNeuronav/Ibis/wiki/Build-instructions----Windows-10)
 
 ###  Ubuntu 20.04 
 
