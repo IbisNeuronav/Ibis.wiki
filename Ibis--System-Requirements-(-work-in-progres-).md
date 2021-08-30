@@ -12,8 +12,7 @@ automatically downloaded and compiled as part of the build process. [1]
 
 - Windows 10 64bit, MacOS  > 10.6, or Ubuntu 20.04
 - 4GB of memory
-- 1280x1024 monitor resolution
-- dedicated graphics with at least 1GB or memory
+- recommended dedicated graphics with at least 1GB or memory required only if you need registration and volume reconstruction
 - multi-core or multi-CPU setup useful
 
 #  Additional Software
