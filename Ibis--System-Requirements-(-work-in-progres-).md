@@ -11,7 +11,7 @@ automatically downloaded and compiled as part of the build process. [1]
 ## The system requirements for IBIS include:
 
 - Windows 10 64bit, MacOS  > 10.6, or Ubuntu 20.04
-- 8GB of memory
+- 4GB of memory
 - 1280x1024 monitor resolution
 - dedicated graphics with at least 1GB or memory
 - multi-core or multi-CPU setup useful
