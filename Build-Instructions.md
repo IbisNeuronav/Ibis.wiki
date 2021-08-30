@@ -13,6 +13,12 @@ For every official release of IBIS, a branch called `release-x.y` is created whe
 
 ## Installing dependencies 
 
+### Windows 10
+
+On Windows 10 IBIS requires the following dependencies:
+
+CMake, OpenCL, Qt version 5.12.9, and a C++ compiler such as Microsoft Visual Studio 2019.
+
 ### Ubuntu 20.04
 
 Install mandatory dependencies:
@@ -38,6 +44,13 @@ The easiest way to build IBIS from scratch is to use the SuperBuild mechanism wh
 `> cd <basedir>/build`  
 `> cmake <basedir>/src/IbisSuperBuild`  
   
+
+### Windows 10
+
+You may find detailed instructions in the [Build instructions on Windows 10 (Home edition)](https://github.com/IbisNeuronav/Ibis/wiki/Build-instructions-on-Windows-10-(Home-edition))
+
+###  Ubuntu 20.04 
+
 On Ubuntu, cmake should be able to find Qt5 if it is installed through the standard package manager. On macOS, where Qt is typically installed in the home folder, you might need to tell cmake where Qt5 is located:  
   
 `> cmake -DQt5_DIR:PATH=<path of qt5> <basedir>/src/IbisSuperBuild`  
@@ -47,3 +60,7 @@ where `<path of qt5>` should be replaced by the path of the directory that conta
 Once cmake succeeded just make:
   
 `> make`  
+
+### MacOS
+
+You may find detailed instructions in the [Notes on building ibis on macOS Catalina version 10.15.7] (https://github.com/IbisNeuronav/Ibis/wiki/Notes-on-building-ibis-on-macOS-Catalina-version-10.15.7)
