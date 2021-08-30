@@ -1,3 +1,5 @@
+The build was done on macOS  Catalina version 10.15.7.
+
 # Git
 
 Make sure you have Git installed
