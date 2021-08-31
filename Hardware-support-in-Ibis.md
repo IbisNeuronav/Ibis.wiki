@@ -19,4 +19,4 @@ For the moment, Ibis relies on a series of configuration files located in `<Home
 * **Images (dir)**: Images that may be used by xml files in PlusConfigFiles 
 
 ## A basic example
-todo: put example IbisPlus config file and Plus config file to start a simulator session
+Examples of configuration files may be found at [Hardware Configuration Examples](https://github.com/IbisNeuronav/IbisExampleData/tree/master/HardwareConfigurationExamples).
