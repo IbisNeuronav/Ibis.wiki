@@ -62,4 +62,4 @@ Once cmake succeeded just make:
 
 ### MacOS
 
-You may find detailed instructions in the [Notes on building ibis on macOS Catalina version 10.15.7] (https://github.com/IbisNeuronav/Ibis/wiki/Notes-on-building-ibis-on-macOS-Catalina-version-10.15.7)
+You may find detailed instructions in the [Build Instructions macOS Catalina version 10.15.7] (https://github.com/IbisNeuronav/Ibis/wiki/Build-Instructions--macOS)
