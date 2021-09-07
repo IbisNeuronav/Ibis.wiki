@@ -1,5 +1,16 @@
-Ibis communicates with hardware devices such as tracking systems, ultrasound machines and video camera with a special module
-IbisHardwareModuleIGSIO
+Ibis communicates with hardware devices such as tracking systems, ultrasound machines and video camera with two different modules:
+
+* IbisHardwareModule (legacy)
+* IbisHardwareModuleIGSIO (preferred)
+
+# IbisHardwareModule
+
+The legacy module is limited to the following devices:
+
+* Tracking: NDI Polaris systems
+* US images: Video4Linux2 (V4L2) compatible capture card
+* Live video for augmented reality (AR): FlyCapture SDK (for PointGrey cameras) or V4L2
+* The module can also build only on the currently supported version of Linux.
 
 
 # IbisHardwareModuleIGSIO
