@@ -12,6 +12,8 @@ The legacy module is limited to the following devices:
 * Live video for augmented reality (AR): FlyCapture SDK (for PointGrey cameras) or V4L2
 * The module can also build only on the currently supported version of Linux.
 
+## Building
+The legacy hardware module is built by default on Linux. Build is controlled by option IBIS_BUILD_HARDWARE_MODULE in CMake. The option is simply not shown in Windows or Mac. Support for PointGrey cameras is not turned on by default since it requires installing the FlyCapture2 SDK from PointGrey. PointGrey support is enabled with option USE_POINT_GREY_CAMERA in CMake.
 
 # IbisHardwareModuleIGSIO
 In order to support a large range of hardware devices, we have developed a new module (IbisHardwareModuleIGSIO) that can receive data from any OpenIGTLink-compatible device, most commonly the [Plus Toolkit](https://plustoolkit.github.io/). The Plus Toolkit is an external executable that supports communication with a wide variety of hardware devices and transmits the data to clients using a generic protocol: OpenIGTLink. Using this protocol, Ibis is able to connect to the PlusToolkit program and recover the data. 
