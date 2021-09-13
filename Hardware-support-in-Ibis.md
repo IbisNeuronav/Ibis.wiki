@@ -32,3 +32,4 @@ For the moment, Ibis relies on a series of configuration files located in `<Home
 
 ## A basic example
 Examples of configuration files may be found at [Hardware Configuration Examples](https://github.com/IbisNeuronav/IbisExampleData/tree/master/HardwareConfigurationExamples).
+You may find out how to write configuration files in [Writing Configuration Files for Plus Server](https://github.com/IbisNeuronav/IbisExampleData/wiki/Writing-Configuration-Files-for-Plus-Server)
