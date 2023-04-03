@@ -36,6 +36,8 @@ Some variables that may have to be set using CMake are:
 
 Qt5_DIR (Example of a possible path C:\Qt\Qt5.12.9\5.12.9\msvc2017_64\lib\cmake\Qt5)
 
+When compiling OpenCV, CMAKE_BUILD_TYPE also needs to be filled to the desired build type.
+
 Finally, once the SuperBuild is done, Ibis itself needs to be compiled separately, because it can only be compiled with one type at a time. Some examples of types are "Debug", "Release", etc. 
 
 In order to do it:    
