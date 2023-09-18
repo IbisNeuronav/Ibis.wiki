@@ -1,6 +1,3 @@
-
-
-
 # Getting the code
 
 You can use the program "git bash", which offers a command line to execute instructions.
