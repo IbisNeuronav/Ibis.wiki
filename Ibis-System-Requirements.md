@@ -8,7 +8,7 @@ IBIS can easily be compiled for all major operating systems (Linux, macOS, Windo
 
 ## IBIS suggested setup:
 
-- Windows 10 64bit, macOS > 10.12, or Ubuntu 22.04
+- Windows 10 64bit, macOS > 10.15, or Ubuntu 22.04
 - at least 4GB of memory 
 - recommended dedicated graphics with at least 1GB or memory required only if you need registration and volume reconstruction
 - multi-core or multi-CPU setup useful
@@ -21,7 +21,7 @@ In order to support a much larger range of hardware devices, we have developed a
 
 ## Qt
 
-Version 5.12.12 or 5.15.2
+Version 5.12.8 or 5.15.2
 
 ## OpenCl
 Version 1.2
