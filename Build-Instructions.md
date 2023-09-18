@@ -1,4 +1,4 @@
-The IBIS platform is currently maintained for Ubuntu 20.04, macOS > 10.6 and Windows 10. The program may be compiled on various other platforms as it relies only on cross-platform libraries, but it is not guaranteed. Minimum required version of cmake is 3.5. 
+The IBIS platform is currently maintained for Ubuntu 22.04, macOS > 10.15 and Windows 10. The program may be compiled on various other platforms as it relies only on cross-platform libraries, but it is not guaranteed. Minimum required version of CMake is 3.5. It may also work on older OS versions, but is untested.
 
 These instruction assume you are compiling IBIS in a folder called `<basedir>`. We will put source code in `<basedir>/src` and build in `<basedir>/build`.
 ## Getting the code
@@ -17,13 +17,13 @@ For every official release of IBIS, a branch called `release-x.y` is created whe
 
 On Windows 10 IBIS requires the following dependencies:
 
-CMake, OpenCL, Qt version 5.12.9, and a C++ compiler such as Microsoft Visual Studio 2019.
+CMake, OpenCL, Qt version 5.12.8, and a C++ compiler such as Microsoft Visual Studio 2019.
 
-### Ubuntu 20.04
+### Ubuntu 22.04
 
 Install mandatory dependencies:
 
-`> sudo apt-get install git cmake g++ libxt-dev qttools5-dev libqt5x11extras5-dev`
+`> sudo apt-get install git cmake g++ libxt-dev qtbase5-dev qttools5-dev libqt5x11extras5-dev`
 
 Optionally, you can also install package `cmake-qt-gui` to facilitate configuration.
 
@@ -31,9 +31,10 @@ OpenCL is mandatory for GPU computing, install the following extra packages: `oc
 
 PointGrey has not released a driver for Ubuntu 18.04 so the cameras are not yet supported.   
 
-Qt version released with Ubuntu 20.04 is 5.12.
+Qt version released with Ubuntu 22.04 is 5.12.
 
 ### macOS
+
 The only required dependency on macOS is Qt5. The simplest way to get Qt5 is to download the latest online installer from <https://www.qt.io/download-open-source/>.   
 
 ## Building
@@ -48,18 +49,19 @@ The easiest way to build IBIS from scratch is to use the SuperBuild mechanism wh
 ### Windows 10
 
 You may find detailed instructions in the [Build instructions Windows 10](https://github.com/IbisNeuronav/Ibis/wiki/Build-instructions--Windows-10)
-###  Ubuntu 20.04 
 
-On Ubuntu, cmake should be able to find Qt5 if it is installed through the standard package manager. On macOS, where Qt is typically installed in the home folder, you might need to tell cmake where Qt5 is located:  
+###  Ubuntu 22.04 
+
+On Ubuntu, CMake should be able to find Qt5 if it is installed through the standard package manager. On macOS, where Qt is typically installed in the home folder, you might need to tell CMake where Qt5 is located:  
   
 `> cmake -DQt5_DIR:PATH=<path of qt5> <basedir>/src/IbisSuperBuild`  
   
 where `<path of qt5>` should be replaced by the path of the directory that contains the file `Qt5Config.cmake`.  
 
-Once cmake succeeded just make:
+Once CMake succeeds just make:
   
 `> make`  
 
-### MacOS
+### macOS
 
 You may find detailed instructions in the [Build Instructions macOS Catalina version 10.15.7] (https://github.com/IbisNeuronav/Ibis/wiki/Build-Instructions--macOS)
