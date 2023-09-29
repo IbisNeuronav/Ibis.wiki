@@ -17,21 +17,19 @@ For every official release of IBIS, a branch called `release-x.y` is created whe
 
 On Windows 10 IBIS requires the following dependencies:
 
-CMake, OpenCL, Qt version 5.12.8, and a C++ compiler such as Microsoft Visual Studio 2019.
+CMake, OpenCL, Qt version 5.15.2, and a C++ compiler such as Microsoft Visual Studio 2019.
 
-### Ubuntu 22.04
+### Linux Mint 21 (Ubuntu 22.04)
 
 Install mandatory dependencies:
 
-`> sudo apt-get install git cmake g++ libxt-dev qtbase5-dev qttools5-dev libqt5x11extras5-dev`
+`> sudo apt-get install git cmake g++ libxt-dev qtbase5-dev qttools5-dev libqt5x11extras5-dev libglvnd-dev`
 
 Optionally, you can also install package `cmake-qt-gui` to facilitate configuration.
 
 OpenCL is mandatory for GPU computing, install the following extra packages: `ocl-icd-libopencl1 ocl-icd-opencl-dev opencl-headers nvidia-cuda-dev`
 
-PointGrey has not released a driver for Ubuntu 18.04 so the cameras are not yet supported.   
-
-Qt version released with Ubuntu 22.04 is 5.12.
+Qt version released with Ubuntu 22.04 is 5.15.
 
 ### macOS
 
@@ -52,11 +50,7 @@ You may find detailed instructions in the [Build instructions Windows 10](https:
 
 ###  Ubuntu 22.04 
 
-On Ubuntu, CMake should be able to find Qt5 if it is installed through the standard package manager. On macOS, where Qt is typically installed in the home folder, you might need to tell CMake where Qt5 is located:  
-  
-`> cmake -DQt5_DIR:PATH=<path of qt5> <basedir>/src/IbisSuperBuild`  
-  
-where `<path of qt5>` should be replaced by the path of the directory that contains the file `Qt5Config.cmake`.  
+On Ubuntu, CMake should be able to find Qt5 if it is installed through the standard package manager.
 
 Once CMake succeeds just make:
   
