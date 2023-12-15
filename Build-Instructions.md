@@ -1,4 +1,4 @@
-The IBIS platform is currently maintained for Ubuntu 22.04, macOS > 10.15 and Windows 10. The program may be compiled on various other platforms as it relies only on cross-platform libraries, but it is not guaranteed. Minimum required version of CMake is 3.5. It may also work on older OS versions, but is untested.
+The IBIS platform is currently maintained for Linux Mint 21, macOS 13.6.1 and Windows 10. The program may be compiled on various other platforms as it relies only on cross-platform libraries, but it is not guaranteed. It may also work on older OS versions, but is untested and support cannot be provided for them. Other Ubuntu 22.04 variants would likely work as well.
 
 These instruction assume you are compiling IBIS in a folder called `<basedir>`. We will put source code in `<basedir>/src` and build in `<basedir>/build`.
 ## Getting the code
@@ -11,29 +11,33 @@ For every official release of IBIS, a branch called `release-x.y` is created whe
 `> cd src`  
 `> git checkout release-x.y`  
 
-## Installing dependencies 
+## Prerequisites
+
+IBIS requires installation of the following dependencies before building:
+
+* [git](https://git-scm.com/downloads)
+* [CMake](https://cmake.org/download/) (minimum version 3.12)
+* [OpenCL](https://www.khronos.org/opencl/) (see platform-specific instructions for details)
+* [Qt](https://www.qt.io/download-open-source) (currently tested with 5.15.2)
 
 ### Windows 10
 
-On Windows 10 IBIS requires the following dependencies:
+A manual on how to install OpenCL on Windows can be found [here](https://streamhpc.com/blog/2015-03-16/how-to-install-opencl-on-windows/).
+Additionally, make sure to restart the computer so that OpenCL is recognized by the system.
 
-CMake, OpenCL, Qt version 5.15.2, and a C++ compiler such as Microsoft Visual Studio 2019.
+Other dependencies can be downloaded from the above links. On Windows, IBIS additionally requires a C++ compiler such as [Microsoft Visual Studio 2022](https://visualstudio.microsoft.com/downloads/).
 
 ### Linux Mint 21 (Ubuntu 22.04)
 
-Install mandatory dependencies:
+On Linux Mint, all required dependencies can be installed by running the following command:
 
-`> sudo apt-get install git cmake g++ libxt-dev qtbase5-dev qttools5-dev libqt5x11extras5-dev libglvnd-dev`
+`> sudo apt-get install git cmake g++ libxt-dev qtbase5-dev qttools5-dev libqt5x11extras5-dev libglvnd-dev ocl-icd-libopencl1 ocl-icd-opencl-dev opencl-headers nvidia-cuda-dev`
 
 Optionally, you can also install package `cmake-qt-gui` to facilitate configuration.
 
-OpenCL is mandatory for GPU computing, install the following extra packages: `ocl-icd-libopencl1 ocl-icd-opencl-dev opencl-headers nvidia-cuda-dev`
-
-Qt version released with Ubuntu 22.04 is 5.15.
-
 ### macOS
 
-The only required dependency on macOS is Qt5. The simplest way to get Qt5 is to download the latest online installer from <https://www.qt.io/download-open-source/>.   
+The only required dependency on macOS is Qt5. The simplest way to get Qt5 is to download the latest online installer from [their website](https://www.qt.io/download-open-source).
 
 ## Building
 
@@ -43,19 +47,20 @@ The easiest way to build IBIS from scratch is to use the SuperBuild mechanism wh
 `> cd <basedir>/build`  
 `> cmake <basedir>/src/IbisSuperBuild`  
   
+### Windows
 
-### Windows 10
+You may find detailed instructions in the [Build instructions Windows 10](https://github.com/IbisNeuronav/Ibis/wiki/Build-instructions--Windows-10).
 
-You may find detailed instructions in the [Build instructions Windows 10](https://github.com/IbisNeuronav/Ibis/wiki/Build-instructions--Windows-10)
+###  Linux Mint
 
-###  Ubuntu 22.04 
-
-On Ubuntu, CMake should be able to find Qt5 if it is installed through the standard package manager.
+On Ubuntu, CMake should be able to find Qt5 if it is installed through the standard package manager. If installed through the online Qt installer, the path will need to be provided to CMake either through the command line flag -DQt5_DIR=</path/to/Qt/5.15.2/lib/cmake/Qt5> or by setting the Qt5_DIR option in the gui.
 
 Once CMake succeeds just make:
   
-`> make`  
+`> make`
+
+The jobs option can also be set to accelerate the build process through parallel processing. For instance on an 8-core machine, the build command would be `make -j8`.
 
 ### macOS
 
-You may find detailed instructions in the [Build Instructions macOS Catalina version 10.15.7] (https://github.com/IbisNeuronav/Ibis/wiki/Build-Instructions--macOS)
+You may find detailed instructions in the [Build Instructions macOS](https://github.com/IbisNeuronav/Ibis/wiki/Build-Instructions--macOS).
