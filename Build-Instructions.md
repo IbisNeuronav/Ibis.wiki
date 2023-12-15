@@ -9,14 +9,14 @@ IBIS requires installation of the following dependencies before building:
 * [OpenCL](https://www.khronos.org/opencl/) (see platform-specific instructions for details)
 * [Qt](https://www.qt.io/download-open-source) (currently tested with 5.15.2)
 
-### Windows 10
+### Windows
 
 A manual on how to install OpenCL on Windows can be found [here](https://streamhpc.com/blog/2015-03-16/how-to-install-opencl-on-windows/).
 Additionally, make sure to restart the computer so that OpenCL is recognized by the system.
 
 Other dependencies can be downloaded from the above links. On Windows, IBIS additionally requires a C++ compiler such as [Microsoft Visual Studio 2022](https://visualstudio.microsoft.com/downloads/).
 
-### Linux Mint 21 (Ubuntu 22.04)
+### Linux
 
 On Linux Mint, all required dependencies can be installed by running the following command:
 
@@ -53,9 +53,9 @@ The easiest way to build IBIS from scratch is to use the SuperBuild mechanism wh
 
 You may find detailed instructions in the [Build instructions Windows 10](https://github.com/IbisNeuronav/Ibis/wiki/Build-instructions--Windows-10).
 
-###  Linux Mint
+###  Linux
 
-On Ubuntu, CMake should be able to find Qt5 if it is installed through the standard package manager. If installed through the online Qt installer, the path will need to be provided to CMake either through the command line flag -DQt5_DIR=</path/to/Qt/5.15.2/lib/cmake/Qt5> or by setting the Qt5_DIR option in the gui.
+On Linux Mint (and other Debian-based systems), CMake should be able to find Qt5 if it is installed through the standard package manager. If installed through the online Qt installer, the path will need to be provided to CMake either through the command line flag -DQt5_DIR=</path/to/Qt/5.15.2/lib/cmake/Qt5> or by setting the Qt5_DIR option in the gui.
 
 Once CMake succeeds just make:
   
