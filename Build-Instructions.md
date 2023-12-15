@@ -1,4 +1,4 @@
-The IBIS platform is currently maintained for Linux Mint 21, macOS 13.6.1 and Windows 10. The program may be compiled on various other platforms as it relies only on cross-platform libraries, but it is not guaranteed. It may also work on older OS versions, but is untested and support cannot be provided for them. Other Ubuntu 22.04 variants would likely work as well.
+The IBIS platform is currently maintained for Linux Mint 21, macOS 13.6.1 and Windows 10. The program may be compiled on various other platforms as it relies only on cross-platform libraries, but it is not guaranteed. It may also work on older or newer OS versions, but is untested and support cannot be provided for them. Other Ubuntu 22.04 variants would likely work as well.
 
 These instruction assume you are compiling IBIS in a folder called `<basedir>`. We will put source code in `<basedir>/src` and build in `<basedir>/build`.
 ## Getting the code
