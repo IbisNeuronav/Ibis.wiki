@@ -1,4 +1,4 @@
-The build was done on macOS  Catalina version 10.15.7.
+The build process shown here was done on macOS Catalina version 10.15.7. Required steps should however be near-identical on newer versions of macOS.
 
 # Git
 
@@ -21,13 +21,13 @@ Qt (pronounced “cute”) is a software to develop GUIs (like that of IBIS) and
 2. Download [Qt](https://www.qt.io/download-open-source). 
 3. To download Qt, you will need to make an account. Do this when prompted by the installer. 
 4. Follow the Qt Setup installer
-5. Download Qt 5.12.9, unless more recent versions have been successfully tested with Ibis. Selecting components: 
+5. Download Qt 5.12.9, unless more recent versions have been successfully tested with IBIS. Selecting components: 
 
 ![image](https://user-images.githubusercontent.com/19712227/98265126-b76db180-1f56-11eb-9097-d594bb982416.png)    
 Figure 2.
 6. This process installs Qt in /Users/username/Qt (unless otherwise specified).
 
-# Building Ibis
+# Building IBIS
 
 1. Make a directory to keep the source code (and builds). This directory is referred to below as basedir. In terminal, navigate to the desired folder (cd folder_name). Create a new directory (mkdir  basedir). 
 
@@ -43,13 +43,13 @@ Useful link (fetch upstream + git push origin master):
 
 3. Make a directory for the build (mkdir build).
 
-4. So far, the Ibis source code is downloaded in src and a directory for the build is created. The basedir directory (called “ibis” here) should look like this: 
+4. So far, the IBIS source code is downloaded in src and a directory for the build is created. The basedir directory (called “ibis” here) should look like this: 
 
 ![image](https://user-images.githubusercontent.com/19712227/98265529-2f3bdc00-1f57-11eb-8dbf-7ce40bc09d92.png)    
 Figure 3.
 
-5. Now, it’s time to build Ibis! For the first time building Ibis, it is easiest to use the SuperBuild mechanism (see basedir/src/IbisSuperBuild). The SuperBuild mechanism builds the dependencies Ibis requires, for example VTK and ITK. In future builds, these dependencies can be accessed so another SuperBuild is not required. 
-6. To build Ibis, CMake is used to create a makefile from the source code. The makefile contains instructions to build programs. Open CMake. In the “source code” field, enter the path to IbisSuperBuild (basedir/src/IbisSuperBuild). In the “build binaries” field, enter the path to build (basedir/build). Next, press Configure (red box in the figure below). 
+5. Now, it’s time to build IBIS! For the first time building IBIS, it is easiest to use the SuperBuild mechanism (see basedir/src/IbisSuperBuild). The SuperBuild mechanism builds the dependencies IBIS requires, for example VTK and ITK. In future builds, these dependencies can be accessed so another SuperBuild is not required. 
+6. To build IBIS, CMake is used to create a makefile from the source code. The makefile contains instructions to build programs. Open CMake. In the “source code” field, enter the path to IbisSuperBuild (basedir/src/IbisSuperBuild). In the “build binaries” field, enter the path to build (basedir/build). Next, press Configure (red box in the figure below). 
 
 ![image](https://user-images.githubusercontent.com/19712227/98265764-7aee8580-1f57-11eb-9c3a-06863867562d.png)    
 Figure 4.
@@ -59,7 +59,7 @@ Figure 4.
 ![image](https://user-images.githubusercontent.com/19712227/98266067-dae52c00-1f57-11eb-873e-51bd5f736e5e.png)    
 Figure 5.
 
-8. Press Configure again. Now, CMake should look something like the figure below. You have the option to build Elastix and OpenCV. These may be required to use some Ibis plug-ins, but are not required for basic functionality. Check the boxes if you want them built. Press Configure again.
+8. Press Configure again. Now, CMake should look something like the figure below. You have the option to build Elastix and OpenCV. These may be required to use some IBIS plug-ins, but are not required for basic functionality. Check the boxes if you want them built. Press Configure again.
 
 ![image](https://user-images.githubusercontent.com/19712227/98266270-18e25000-1f58-11eb-8e45-d17e313e21de.png)    
 Figure 6.
@@ -82,12 +82,7 @@ Figure 10.
 
 11. Now, in Terminal, navigate to the build folder (cd basedir/build). Once there, use the “make” Linux/Unix command by simply typing “make” (make -j# will be faster, # is number of jobs to run simultaneously – eg. make -j3). This will begin the SuperBuild process.  In the Terminal window, you should see a constant stream of downloads and installs. 
 
-Note that (currently) an error occurs before the SuperBuild finishes. This is reported as an issue (#348) on the Ibis GitHub page. Despite the error, Ibis works as intended. 
-
-![image](https://user-images.githubusercontent.com/19712227/98267088-fd2b7980-1f58-11eb-8893-018e066c5131.png)    
-Figure 11.
-
-Once the SuperBuild finishes, Ibis is built! You will notice the dependencies are also built in basedir/build/IbisDeps. The Ibis application is located in basedir/build/Ibis/Ibis. 
+Once the SuperBuild finishes, IBIS is built! You will notice the dependencies are also built in basedir/build/IbisDeps. The IBIS application is located in basedir/build/Ibis/Ibis. 
 
 ![image](https://user-images.githubusercontent.com/19712227/98267252-29df9100-1f59-11eb-8167-f3ff6cd07312.png)    
 Figure 12.
@@ -95,10 +90,9 @@ Figure 12.
 You may look at the [Getting Started guide](https://github.com/IbisNeuronav/Ibis/wiki/IBIS-Getting-Started).
 
 
-
 # Qt Creator
 
-When installing Qt5.12, the IDE Qt Creator was also installed. Ibis can be open, built and run from Qt Creator. 
+When installing Qt5.12, the IDE Qt Creator was also installed. IBIS can be open, built and run from Qt Creator. 
 
 Open Qt Creator (found in /Users/username/Qt/). 
 
@@ -106,7 +100,3 @@ Open Qt Creator (found in /Users/username/Qt/).
 Figure 13.
 
 In the projects tab, open the CMakeLists.txt file (basedir/src/CMakeLists.txt). After this, you can import the existing build ((basedir/build/Ibis). From here, you can edit and debug the code. 
-
-
-
-
