@@ -1,16 +1,5 @@
 The IBIS platform is currently maintained for Linux Mint 21, macOS 13.6.1 and Windows 10. The program may be compiled on various other platforms as it relies only on cross-platform libraries, but it is not guaranteed. It may also work on older or newer OS versions, but is untested and support cannot be provided for them. Other Ubuntu 22.04 variants would likely work as well.
 
-These instruction assume you are compiling IBIS in a folder called `<basedir>`. We will put source code in `<basedir>/src` and build in `<basedir>/build`.
-## Getting the code
-`> mkdir <basedir>`  
-`> cd <basedir>`   
-`> git clone https://github.com/IbisNeuronav/Ibis.git src`  
-  
-For every official release of IBIS, a branch called `release-x.y` is created where `x.y` is the version of the release. To get the code for a particular release, do the following:  
-  
-`> cd src`  
-`> git checkout release-x.y`  
-
 ## Prerequisites
 
 IBIS requires installation of the following dependencies before building:
@@ -39,13 +28,26 @@ Optionally, you can also install package `cmake-qt-gui` to facilitate configurat
 
 The only required dependency on macOS is Qt5. The simplest way to get Qt5 is to download the latest online installer from [their website](https://www.qt.io/download-open-source).
 
+## Getting the code
+
+These instruction assume you are compiling IBIS in a folder called `<basedir>`. We will put source code in `<basedir>/src` and build in `<basedir>/build`.
+
+`> mkdir <basedir>`  
+`> cd <basedir>`   
+`> git clone https://github.com/IbisNeuronav/Ibis.git src`
+  
+For every official release of IBIS, a branch called `release-x.y` is created where `x.y` is the version of the release. To get the code for a particular release, do the following:  
+  
+`> cd src`  
+`> git checkout release-x.y`
+
 ## Building
 
 The easiest way to build IBIS from scratch is to use the SuperBuild mechanism which will build IBIS and will also download and build all of the dependencies in the proper version and with required compilation flags. To run the SuperBuild, type this:  
 
 `> mkdir <basedir>/build`  
 `> cd <basedir>/build`  
-`> cmake <basedir>/src/IbisSuperBuild`  
+`> cmake <basedir>/src/IbisSuperBuild`
   
 ### Windows
 
