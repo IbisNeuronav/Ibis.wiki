@@ -22,7 +22,7 @@ For the moment, Ibis relies on a series of configuration files located in `<Home
 Examples of configuration files may be found at [Hardware Configuration Examples](https://github.com/IbisNeuronav/IbisExampleData/tree/master/HardwareConfigurationExamples).
 You may find out how to write configuration files in [Writing Configuration Files for Plus Server](https://github.com/IbisNeuronav/Ibis/wiki/Writing-Configuration-Files-for-Plus-Server)
 
-# IbisHardwareModule
+# IbisHardwareModule (legacy)
 
 The legacy module is limited to the following devices:
 
