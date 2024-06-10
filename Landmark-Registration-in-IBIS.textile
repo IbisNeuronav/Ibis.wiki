@@ -1,4 +1,4 @@
-We are using in ibis LandmarkRegistrationObject for registering two images by a least square fit of two sets of user defined points, functionality provided by vtkLandmarkTransform and LandmarkRegistrationObject ibis plugin.
+We are using in IBIS LandmarkRegistrationObject for registering two images by a least square fit of two sets of user defined points, functionality provided by vtkLandmarkTransform and LandmarkRegistrationObject IBIS plugin.
 The first set of points, called source points, is usually picked with mouse on an image in the scene ( e.g. MRI of patient’s head), the second, called target points, is picked with a tracked pointer in real world (e.g. patient’s head).  
 Points are represented by spheres in 3D view and by circles with cross hair in 2D views.
 
