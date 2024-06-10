@@ -117,7 +117,7 @@ Selection of the configuration file that describes tracking tools used in the sc
 ![ibisigsiosettings](https://user-images.githubusercontent.com/19712227/83804059-8e7d8380-a67b-11ea-8b0a-23bb084db92d.png)    
     Figure 8. IGSIO Configuration File
 
-The pull down list contains all the configurations file from the directory ~/.ibis/IbisConfig/PlusToolkit/IbisPlusConfigFiles.
+The pull down list contains all the configurations file from the directory ~/.ibis/PlusToolkit/IbisPlusConfigFiles.
 Select the one that corresponds to your tracking tools and click on Apply.
 You may check the box "Automatically start last config" if you want to use it in the next IBIS session.
 
