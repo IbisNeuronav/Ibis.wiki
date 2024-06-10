@@ -1,3 +1,5 @@
+Follow the [general instructions](https://github.com/IbisNeuronav/Ibis/wiki/Build-Instructions:-General) first to install dependencies.
+
 # Getting the code
 
 You can use the program [git bash](https://gitforwindows.org/), which offers a command line to execute instructions.
