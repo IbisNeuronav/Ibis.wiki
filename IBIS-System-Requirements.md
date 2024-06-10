@@ -4,7 +4,7 @@ neurosurgery](https://link.springer.com/article/10.1007/s11548-016-1478-0) [[1](
 
 # Hardware and Software Requirements
 
-IBIS can easily be compiled for all major operating systems (Linux, macOS, Windows) using the CMake cross-platform build program. The required version of external dependencies like ITK, VTK and OpenCV can automatically be downloaded and compiled as part of the SuperBuild build process. (See [instructions](https://github.com/IbisNeuronav/Ibis/wiki/Build-Instructions#building) on how to perform the SuperBuild.)
+IBIS can easily be compiled for all major operating systems (Linux, macOS, Windows) using the CMake cross-platform build program. The required version of external dependencies like ITK, VTK and OpenCV can automatically be downloaded and compiled as part of the SuperBuild build process. (See [instructions](https://github.com/IbisNeuronav/Ibis/wiki/Build-Instructions%3A-General) on how to perform the SuperBuild.)
 
 ## IBIS suggested setup:
 
