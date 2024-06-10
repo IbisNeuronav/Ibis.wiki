@@ -1,7 +1,7 @@
 We use two sets of configuration files. One set **IbisPlusConfigFiles** consists of files read by IBIS, the other one **PlusConfigFiles** of files read by Plus Server. All configuration files are in XML format.
 
 # IBIS Configuration Files 
-IBIS configuration files are stored in $HOME/.ibis/PlusToolkit/IbisPlusConfigFiles. They contain 3 sections: Servers, Tools and Association. Below is an example of such configuration file:
+IBIS configuration files are stored in $HOME/.ibis/PlusToolkit/IbisPlusConfigFiles. A configuration should contain 3 sections: Servers, Tools and Associations. Each of these should have an NumberOfElements tag to specify the number of elements that the section contains. Servers describe hosts that will stream data. In the example below, PlusServer runs on the same machine as the IBIS software. Tools describe objects in Ibis that will be associated with data being streamed. In the example below, Webcam is the only tool used, a CameraObject. Associations describe the pairing between hosts and objects. In the example below, the camera will receive its image data from the connected PlusServer.
 
 ```xml
 <!DOCTYPE configML>
@@ -37,8 +37,6 @@ IBIS configuration files are stored in $HOME/.ibis/PlusToolkit/IbisPlusConfigFil
 
 </configuration>
 ```
-
-A configuration should contain 3 sections: Servers, Tools and Associations. Each of these should have an NumberOfElements tag to specify the number of elements that the section contains. Servers describe hosts that will stream data. In the example above, PlusServer runs on the same machine as the IBIS software. Tools describe objects in Ibis that will be associated with data being streamed. In the example above, Webcam is the only tool used, a CameraObject. Associations describe the pairing between hosts and objects. In the example above, the camera will receive its image data from the connected PlusServer.
 
 Every server is described in Element_n section:
 * ServerName
