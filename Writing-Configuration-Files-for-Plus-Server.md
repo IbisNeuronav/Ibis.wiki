@@ -38,24 +38,24 @@ IBIS configuration files are stored in $HOME/.ibis/PlusToolkit/IbisPlusConfigFil
 </configuration>
 ```
 
-Every server is described in `Element_n `section:
+Every server is described in `Element_n` section:
 * `ServerName`
 * `IPAddress`
 * `Port`
-* `StartAuto `is a boolean specifying automatic start of the server ( 0 or 1 ). When on, IBIS will try to launch a PlusServer with the specified configuration (dependent on the PlusServer path being present in the IBIS settings).
-* `ConnectAuto `is a boolean specifying automatic connection to the server ( 0 or 1 ). When on, IBIS will try to connect to the server upon succesful loading of the configuration.
-* `PlusConfigFile `is the name of the PlusServer config file that will be used if `StartAuto `is set to true. That file must be placed in $HOME/.ibis/PlusToolkit/PlusConfigFiles.
+* `StartAuto` is a boolean specifying automatic start of the server ( 0 or 1 ). When on, IBIS will try to launch a PlusServer with the specified configuration (dependent on the PlusServer path being present in the IBIS settings).
+* `ConnectAuto` is a boolean specifying automatic connection to the server ( 0 or 1 ). When on, IBIS will try to connect to the server upon successful loading of the configuration.
+* `PlusConfigFile` is the name of the PlusServer config file that will be used if `StartAuto` is set to true. That file must be placed in $HOME/.ibis/PlusToolkit/PlusConfigFiles.
 
-Every tool is described in the `Element_n `section:
-* `ToolName `is the name of the tool and needs to match the `ToolName `of the corresponding Associations.
-* `ToolType `is the type of tool and can be one of `Camera`, `UsProbe `or `Pointer`.
-* `ToolParamFile `is a file containing the tool parameters (e.g. the calibration matrix). It will be generated and saved in the ToolParams folder by IBIS if absent.
-* `ToolModelFile `is a file containing the geometry of the model representing the tool.
+Every tool is described in the `Element_n` section:
+* `ToolName` is the name of the tool and needs to match the `ToolName` of the corresponding Associations.
+* `ToolType` is the type of tool and can be one of `Camera`, `UsProbe` or `Pointer`.
+* `ToolParamFile` is a file containing the tool parameters (e.g. the calibration matrix). It will be generated and saved in the ToolParams folder by IBIS if absent.
+* `ToolModelFile` is a file containing the geometry of the model representing the tool.
 
-Every association is described in `Element_n `section:
-* `DeviceName `(needs to match the Transform or Image Name in the Plus configuration)
-* `ToolName `(needs to match the `ToolName `given in the `Tools `section)
-* `ToolPart `is the type of message and can be one of `Image`, `ImageAndTransform`, `Transform `or `Video`.
+Every association is described in `Element_n` section:
+* `DeviceName` (needs to match the `Transform Name` or `Image Name` in the Plus configuration)
+* `ToolName` (needs to match the `ToolName` given in the `Tools` section)
+* `ToolPart` is the type of message and can be one of `Image`, `ImageAndTransform`, `Transform` or `Video`.
 
 # Plus Server Configuration Files
 
