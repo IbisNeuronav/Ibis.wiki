@@ -1,5 +1,5 @@
-* ### [Home](./Home)
-* ### [IBIS System Requirements](./IBIS-System-Requirements)
+* [Home](./Home)
+* [IBIS System Requirements](./IBIS-System-Requirements)
 * [IBIS Getting Started](./IBIS-Getting-Started)
 * [Hardware (imaging and tracking devices) support in IBIS](./Hardware-support-in-IBIS)
 * [Creating Plugins](./Creating-Plugins)
