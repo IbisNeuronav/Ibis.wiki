@@ -1,11 +1,41 @@
 We use two sets of configuration files. One set **IbisPlusConfigFiles** consists of files read by IBIS, the other one **PlusConfigFiles** of files read by Plus Server. All configuration files are in XML format.
 
 # IBIS Configuration Files 
-IBIS configuration files are stored in $HOME/.ibis/PlusToolkit/IbisPlusConfigFiles. They contain 3 sections: Servers, Tools and Association. Image 1 shows an example of such configuration file.
+IBIS configuration files are stored in $HOME/.ibis/PlusToolkit/IbisPlusConfigFiles. They contain 3 sections: Servers, Tools and Association. Below is an example of such configuration file:
 
-![configibis](https://user-images.githubusercontent.com/19712227/133125494-83cffc18-4453-4e8b-9a1d-7cbbbe1b0594.png)
+`<!DOCTYPE configML>
+<configuration>
+    <Servers>
+        <NumberOfElements value="1"/>
+        <Element_0>
+            <ServerName value="Local" />
+            <IPAddress value="localhost" />
+            <Port value="18944" />
+            <StartAuto value="0" />
+            <ConnectAuto value="1" />
+            <PlusConfigFile value="opencv-camera-no-tracking-plus.xml" />
+        </Element_0>
+    </Servers>
+    <Tools>
+        <NumberOfElements value="1"/>
+        <Element_0>
+            <ToolName value="Webcam"/>
+            <ToolType value="Camera"/>
+            <ToolParamFile value="ToolParams/Logitech_webcam.xml"/>
+            <ToolModelFile value="Camera.ply"/>
+        </Element_0>
+    </Tools>
+    <Associations>
+        <NumberOfElements value="1"/>
+        <Element_0>
+            <DeviceName value="Image_Reference"/>
+            <ToolName value="Webcam"/>
+            <ToolPart value="Image"/>
+        </Element_0>
+    </Associations>
 
-            Image 1.
+</configuration>
+`
 
 Lines 3 to 13 form Servers section, in this case the sever is on the same computer as IBIS.
 
@@ -13,29 +43,31 @@ Line 5 declares the number of available servers.
 
 Every server is described in Element_n
  section:
-* server name
-* address IP
-* port number
-* automatic start of the server ( 0 or 1 )
-* automatic connection to the server( 0 or 1 )
-* name of the Plus Server config file, that file must be placed in $HOME/.ibis/PlusToolkit/PlusConfigFiles
+* ServerName
+* IPAddress
+* Port
+* StartAuto is a boolean specifying automatic start of the server ( 0 or 1 ). When on, IBIS will try to launch a PlusServer with the specified configuration (dependent on the PlusServer path being present in the IBIS settings).
+* ConnectAuto is a boolean specifying automatic connection to the server ( 0 or 1 ). When on, IBIS will try to connect to the server upon succesful loading of the configuration.
+* PlusConfigFile is the name of the PlusServer config file that will be used if StartAuto is set to true. That file must be placed in $HOME/.ibis/PlusToolkit/PlusConfigFiles.
 
 Lines 14 to 20 describe tools used by IBIS, in our case WebCam is the only tool used.
 
 Line 15 declares the number of used tools.
 
 Every tool is described in the Element_n section:
-* tool name 
-* tool type ( Camera, UsProbe or Pointer )
+* ToolName is the name of the tool and needs to match the ToolName of the corresponding Associations.
+* ToolType is the type of tool and can be one of Camera, UsProbe or Pointer.
+* ToolParamFile is a file containing the tool parameters (e.g. the calibration matrix). It will be generated and saved in the ToolParams folder by Ibis if absent.
+* ToolModelFile is a file containing the geometry of the model representing the tool.
 
 Lines 21 to 28 describe Association section.
 
 Line 22 declares the number of defined associations.
 
 Every association is described in Element_n section:
-* device name
-* tool name
-* tool part 
+* DeviceName (needs to match the Transform or Image Name in the Plus configuration)
+* ToolName (needs to match the ToolName given in the Tools section)
+* ToolPart is the type of message and can be one of Image, ImageAndTransform, Transform or Video.
 
 # Plus Server Configuration Files
 
