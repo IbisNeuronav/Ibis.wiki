@@ -1,3 +1,5 @@
+Follow the [general instructions](https://github.com/IbisNeuronav/Ibis/wiki/Build-Instructions:-General) first to install dependencies.
+
 The build process shown here was done on macOS Catalina version 10.15.7. Required steps should however be near-identical on newer versions of macOS.
 
 # Git
