@@ -3,7 +3,8 @@ We use two sets of configuration files. One set **IbisPlusConfigFiles** consists
 # IBIS Configuration Files 
 IBIS configuration files are stored in $HOME/.ibis/PlusToolkit/IbisPlusConfigFiles. They contain 3 sections: Servers, Tools and Association. Below is an example of such configuration file:
 
-``<!DOCTYPE configML>
+```xml
+<!DOCTYPE configML>
 <configuration>
     <Servers>
         <NumberOfElements value="1"/>
@@ -35,7 +36,7 @@ IBIS configuration files are stored in $HOME/.ibis/PlusToolkit/IbisPlusConfigFil
     </Associations>
 
 </configuration>
-``
+```
 
 Lines 3 to 13 form Servers section, in this case the sever is on the same computer as IBIS.
 
