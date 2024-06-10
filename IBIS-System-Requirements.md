@@ -1,6 +1,6 @@
 The Intraoperative Brain Imaging System (IBIS) is an open source image-guided neurosurgery (IGNS) platform that replicates most of the basic functionality of it commercial counterparts while allowing for rapid development of new techniques. The platform focuses on intraoperative imaging such as tracked ultrasound and improved visualization through the use of augmented reality. 
 For more information on IBIS we suggest reading the paper [IBIS: an OR ready open-source platform for image-guided
-neurosurgery](https://link.springer.com/article/10.1007/s11548-016-1478-0)[[1](#references)].
+neurosurgery](https://link.springer.com/article/10.1007/s11548-016-1478-0) [[1](#references)].
 
 # Hardware and Software Requirements
 
