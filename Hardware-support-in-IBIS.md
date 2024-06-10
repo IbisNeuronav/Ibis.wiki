@@ -17,7 +17,6 @@ IBIS relies on a series of configuration files located in `<Home Directory>/.ibi
 
 ## A basic example
 Examples of configuration files may be found at [Hardware Configuration Examples](https://github.com/IbisNeuronav/IbisExampleData/tree/master/HardwareConfigurationExamples).
-You may find out how to write configuration files in [Writing Configuration Files for Plus Server](https://github.com/IbisNeuronav/Ibis/wiki/Writing-Configuration-Files-for-Plus-Server)
 
 # IBIS Configuration Files 
 IBIS configuration files are stored in $HOME/.ibis/PlusToolkit/IbisPlusConfigFiles. A configuration should contain 3 sections: `Servers`, `Tools` and `Associations`. Each of these should have an `NumberOfElements` tag to specify the number of elements that the section contains. `Servers` describe hosts that will stream data. In the example below, PlusServer runs on the same machine as the IBIS software. `Tools` describe objects in Ibis that will be associated with data being streamed. In the example below, Webcam is the only tool used, a CameraObject. `Associations` describe the pairing between hosts and objects. In the example below, the camera will receive its image data from the connected PlusServer.
