@@ -1,8 +1,7 @@
   * [Home](./Home)
   * [IBIS System Requirements](./IBIS-System-Requirements)
   * [IBIS Getting Started](./IBIS-Getting-Started)
-  * [Hardware support in IBIS](./Hardware-support-in-IBIS)
-  * [Writing Configuration Files for Plus Server](./Writing-Configuration-Files-for-Plus-Server)
+  * [Hardware (imaging and tracking devices) support in IBIS](./Hardware-support-in-IBIS)
   * [Creating Plugins](./Creating-Plugins)
   * Build Instructions
     * [General](./Build-Instructions%3A-General)
