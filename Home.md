@@ -2,7 +2,7 @@
 
 * For Windows users, executables are available for download in the [Release section](https://github.com/IbisNeuronav/Ibis/releases). (The latest [stable release](https://github.com/IbisNeuronav/Ibis/releases/download/release-3.2.1/Ibis3.2.1-win64-Release.zip) is recommended, but a [nightly build](https://github.com/IbisNeuronav/Ibis/releases/download/latest_dev/ibis-install-windows.zip) is also available.)
 * An overview of the software, its interface and functionality is available in [IBIS Getting Started](IBIS-Getting-Started).
-* Instructions on how to perform a Landmark registration can be found under [Landmark Registration in Ibis](Landmark-Registration-in-ibis).
+* Instructions on how to perform a Landmark registration can be found under [Landmark Registration in IBIS](Landmark-Registration-in-ibis).
 
 # Developers 
 
