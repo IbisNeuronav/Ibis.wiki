@@ -9,7 +9,7 @@ The SuperBuild process of IBIS can automatically build support for OpenIGTLink-e
 ## Using Plus with IBIS
 IBIS can simultaneously connect to multiple PLUS Servers. The servers can be running on the same machine, in which case they can be started and connected to automatically when IBIS starts or they can be running on a different machine and optionally connected to automatically when IBIS starts.
 
-IBIS relies on a series of configuration files located in `<Home Directory>/.ibis/PlusToolkit` to interact with PlusToolkit ( **IbisPlusConfigFiles** consists of files read by IBIS and **PlusConfigFiles** files read by Plus Server). All configuration files are in XML format.: 
+IBIS relies on a series of configuration files located in `<Home Directory>/.ibis/PlusToolkit` to interact with PlusToolkit ( **IbisPlusConfigFiles** consists of files read by IBIS and **PlusConfigFiles** files read by PlusServer). All configuration files are in XML format.: 
 * **IbisPlusConfigFiles (dir)**: contains a specification of tools to instantiate in IBIS, a list of PlusServers to start and/or connect to and associations between devices exported by Plus servers and IBIS tools attributes (images/video and transforms). (See more details [below](https://github.com/IbisNeuronav/Ibis/wiki/Hardware-support-in-IBIS#ibis-configuration-files).)
 * **PlusConfigFiles (dir)**: PlusServer config files that can be used to start local PlusServers.
 * **ToolModels (dir)**: CAD models that may be used by xml files in IbisPlusConfigFiles.
