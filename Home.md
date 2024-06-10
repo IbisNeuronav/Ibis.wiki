@@ -6,7 +6,7 @@
 
 # Developers 
 
-* [Build Instructions](Build-Instructions)
+* [Build Instructions](Build-Instructions%3A-General)
 * [Creating Plugins](Creating-Plugins)
 
 # Contributing to IBIS
