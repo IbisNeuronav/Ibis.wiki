@@ -1,7 +1,7 @@
 IBIS communicates with hardware devices such as tracking systems, ultrasound machines and video camera through IbisHardwareIGSIO.
 
 # IbisHardwareIGSIO
-In order to support a large range of hardware devices, we make use of the [OpenIGTLinkIO](https://igsio.github.io/) library that can receive data from any OpenIGTLink-compatible device, most commonly the [Plus Toolkit](https://plustoolkit.github.io/). The PlusServer (part of the PLUS Toolkit) is an external executable that supports communication with a wide variety of hardware devices and transmits data to clients using a generic protocol: [OpenIGTLink](http://openigtlink.org/developers/spec). Using this protocol, IBIS is able to connect to any device supported by PLUS and recover the streamed data. 
+In order to support a large range of hardware devices, IBIS makes use of the [OpenIGTLinkIO](https://igsio.github.io/) library that can receive data from any OpenIGTLink-compatible device, most commonly the [Plus Toolkit](https://plustoolkit.github.io/). The PlusServer (part of the PLUS Toolkit) is an external executable that supports communication with a wide variety of hardware devices and transmits data to clients using a generic protocol: [OpenIGTLink](http://openigtlink.org/developers/spec). Using this protocol, IBIS is able to connect to any device supported by PLUS and recover the streamed data. 
 
 ## Building Hardware support
 The SuperBuild process of IBIS can automatically build support for OpenIGTLink-enabled devices by checking the option IBIS_BUILD_DEFAULT_HARDWARE_MODULE in CMake. If building Ibis independently (without the SuperBuild, one needs to separately compile OpenIGTLink and OpenIGTLinkIO and set the search paths accordingly when configuring IBIS with CMake. 
