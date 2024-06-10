@@ -38,12 +38,9 @@ IBIS configuration files are stored in $HOME/.ibis/PlusToolkit/IbisPlusConfigFil
 </configuration>
 ```
 
-Lines 3 to 13 form Servers section, in this case the sever is on the same computer as IBIS.
+A configuration should contain 3 sections: Servers, Tools and Associations. Each of these should have an NumberOfElements tag to specify the number of elements that the section contains. Servers describe hosts that will stream data. In the example above, PlusServer runs on the same machine as the IBIS software. Tools describe objects in Ibis that will be associated with data being streamed. In the example above, Webcam is the only tool used, a CameraObject. Associations describe the pairing between hosts and objects. In the example above, the camera will receive its image data from the connected PlusServer.
 
-Line 5 declares the number of available servers.
-
-Every server is described in Element_n
- section:
+Every server is described in Element_n section:
 * ServerName
 * IPAddress
 * Port
@@ -51,19 +48,11 @@ Every server is described in Element_n
 * ConnectAuto is a boolean specifying automatic connection to the server ( 0 or 1 ). When on, IBIS will try to connect to the server upon succesful loading of the configuration.
 * PlusConfigFile is the name of the PlusServer config file that will be used if StartAuto is set to true. That file must be placed in $HOME/.ibis/PlusToolkit/PlusConfigFiles.
 
-Lines 14 to 20 describe tools used by IBIS, in our case WebCam is the only tool used.
-
-Line 15 declares the number of used tools.
-
 Every tool is described in the Element_n section:
 * ToolName is the name of the tool and needs to match the ToolName of the corresponding Associations.
 * ToolType is the type of tool and can be one of Camera, UsProbe or Pointer.
 * ToolParamFile is a file containing the tool parameters (e.g. the calibration matrix). It will be generated and saved in the ToolParams folder by Ibis if absent.
 * ToolModelFile is a file containing the geometry of the model representing the tool.
-
-Lines 21 to 28 describe Association section.
-
-Line 22 declares the number of defined associations.
 
 Every association is described in Element_n section:
 * DeviceName (needs to match the Transform or Image Name in the Plus configuration)
