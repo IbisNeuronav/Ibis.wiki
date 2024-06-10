@@ -1,7 +1,7 @@
 We use two sets of configuration files. One set **IbisPlusConfigFiles** consists of files read by IBIS, the other one **PlusConfigFiles** of files read by Plus Server. All configuration files are in XML format.
 
 # IBIS Configuration Files 
-IBIS configuration files are stored in $HOME/.ibis/PlusToolkit/IbisPlusConfigFiles. A configuration should contain 3 sections: `Servers`, `Tools `and `Associations`. Each of these should have an NumberOfElements tag to specify the number of elements that the section contains. Servers describe hosts that will stream data. In the example below, PlusServer runs on the same machine as the IBIS software. Tools describe objects in Ibis that will be associated with data being streamed. In the example below, Webcam is the only tool used, a CameraObject. Associations describe the pairing between hosts and objects. In the example below, the camera will receive its image data from the connected PlusServer.
+IBIS configuration files are stored in $HOME/.ibis/PlusToolkit/IbisPlusConfigFiles. A configuration should contain 3 sections: `Servers`, `Tools `and `Associations`. Each of these should have an `NumberOfElements `tag to specify the number of elements that the section contains. `Servers `describe hosts that will stream data. In the example below, PlusServer runs on the same machine as the IBIS software. `Tools `describe objects in Ibis that will be associated with data being streamed. In the example below, Webcam is the only tool used, a CameraObject. `Associations `describe the pairing between hosts and objects. In the example below, the camera will receive its image data from the connected PlusServer.
 
 ```xml
 <!DOCTYPE configML>
@@ -38,24 +38,24 @@ IBIS configuration files are stored in $HOME/.ibis/PlusToolkit/IbisPlusConfigFil
 </configuration>
 ```
 
-Every server is described in Element_n section:
-* ServerName
-* IPAddress
-* Port
-* StartAuto is a boolean specifying automatic start of the server ( 0 or 1 ). When on, IBIS will try to launch a PlusServer with the specified configuration (dependent on the PlusServer path being present in the IBIS settings).
-* ConnectAuto is a boolean specifying automatic connection to the server ( 0 or 1 ). When on, IBIS will try to connect to the server upon succesful loading of the configuration.
-* PlusConfigFile is the name of the PlusServer config file that will be used if StartAuto is set to true. That file must be placed in $HOME/.ibis/PlusToolkit/PlusConfigFiles.
+Every server is described in `Element_n `section:
+* `ServerName`
+* `IPAddress`
+* `Port`
+* `StartAuto `is a boolean specifying automatic start of the server ( 0 or 1 ). When on, IBIS will try to launch a PlusServer with the specified configuration (dependent on the PlusServer path being present in the IBIS settings).
+* `ConnectAuto `is a boolean specifying automatic connection to the server ( 0 or 1 ). When on, IBIS will try to connect to the server upon succesful loading of the configuration.
+* `PlusConfigFile `is the name of the PlusServer config file that will be used if `StartAuto `is set to true. That file must be placed in $HOME/.ibis/PlusToolkit/PlusConfigFiles.
 
-Every tool is described in the Element_n section:
-* ToolName is the name of the tool and needs to match the ToolName of the corresponding Associations.
-* ToolType is the type of tool and can be one of Camera, UsProbe or Pointer.
-* ToolParamFile is a file containing the tool parameters (e.g. the calibration matrix). It will be generated and saved in the ToolParams folder by Ibis if absent.
-* ToolModelFile is a file containing the geometry of the model representing the tool.
+Every tool is described in the `Element_n `section:
+* `ToolName `is the name of the tool and needs to match the `ToolName `of the corresponding Associations.
+* `ToolType `is the type of tool and can be one of `Camera`, `UsProbe `or `Pointer`.
+* `ToolParamFile `is a file containing the tool parameters (e.g. the calibration matrix). It will be generated and saved in the ToolParams folder by IBIS if absent.
+* `ToolModelFile `is a file containing the geometry of the model representing the tool.
 
-Every association is described in Element_n section:
-* DeviceName (needs to match the Transform or Image Name in the Plus configuration)
-* ToolName (needs to match the ToolName given in the Tools section)
-* ToolPart is the type of message and can be one of Image, ImageAndTransform, Transform or Video.
+Every association is described in `Element_n `section:
+* `DeviceName `(needs to match the Transform or Image Name in the Plus configuration)
+* `ToolName `(needs to match the `ToolName `given in the `Tools `section)
+* `ToolPart `is the type of message and can be one of `Image`, `ImageAndTransform`, `Transform `or `Video`.
 
 # Plus Server Configuration Files
 
