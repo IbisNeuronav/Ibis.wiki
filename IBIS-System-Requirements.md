@@ -43,6 +43,6 @@ PlusToolkit also supports a large array of hardware devices on most Linux distri
 
 PlusToolkit has a very limited number of hardware drivers for macOS. Still IBIS can be used to prepare data before going to the operating room and to make a post-operational review. macOS build instructions can be found [here](https://github.com/IbisNeuronav/Ibis/wiki/Build-Instructions%3A-macOS%E2%80%90specific).
  
-## References
+# References
 
 1. Drouin S, Kochanowska A, Kersten-Oertel M, Gerard IJ, Zelmann R, De Nigris D, et al. IBIS: an OR ready open-source platform for image-guided neurosurgery. International Journal of Computer Assisted Radiology and Surgery 12:363–378 (2017). [https://doi.org/10.1007/s11548-016-1478-0](https://link.springer.com/article/10.1007/s11548-016-1478-0)
