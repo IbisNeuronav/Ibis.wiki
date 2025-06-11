@@ -32,7 +32,7 @@ The easiest way to build IBIS from scratch is to use the SuperBuild mechanism, w
 
 Some variables that may have to be set using CMake are:
 
-Qt5_DIR (Example of a possible path C:\Qt\Qt5.15.2\msvc2019_64\lib\cmake\Qt5)
+Qt6_DIR (Example of a possible path C:\Qt\6.9.0\msvc2022_64\lib\cmake\Qt6)
 
 The desired build type can be set either from the command line by passing the -DCMAKE_CONFIGURATION_TYPES argument or from the CMake gui by setting the CMAKE_CONFIGURATION_TYPES variable. Valid variable values are `Debug` and `Release`. The default value is `Release`. Ibis only supports building a single configuration at a time.
 
