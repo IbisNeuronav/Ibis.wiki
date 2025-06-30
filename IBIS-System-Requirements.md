@@ -8,7 +8,7 @@ IBIS can easily be compiled for all major operating systems (Linux, macOS, Windo
 
 ## IBIS suggested setup:
 
-- Windows 10 64bit, macOS > 13.6, or Linux Mint 21
+- Windows 11 64bit, macOS > 13.7, or Linux Mint 21
 - at least 4GB of memory 
 - recommended dedicated graphics with at least 1GB or memory required only if you need registration and volume reconstruction
 - multi-core or multi-CPU setup useful
@@ -21,7 +21,7 @@ In order to support a large range of hardware devices, IBIS can receive data fro
 
 ## Qt
 
-Version 5.15.2
+Version >= 6.9.0
 
 ## OpenCl
 
@@ -31,7 +31,7 @@ Version 1.2
 
 General build instructions can be found [here](https://github.com/IbisNeuronav/Ibis/wiki/Build-Instructions%3A-General).
 
-## Windows 10
+## Windows 11
 
 This is our base platform as the PlusToolkit has the largest set of hardware drivers, allowing IBIS to work with devices such as ultrasound scanners, tracking systems or cameras for surgical microscopes. Windows-specific build instructions are available [here](https://github.com/IbisNeuronav/Ibis/wiki/Build-Instructions%3A-Windows%E2%80%90specific).
 
