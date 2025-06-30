@@ -1,4 +1,4 @@
-The IBIS platform is currently maintained for Linux Mint 21, macOS 13.6.1 and Windows 10. The program may be compiled on various other platforms as it relies only on cross-platform libraries, but it is not guaranteed. It may also work on older or newer OS versions, but is untested and support cannot be provided for them. Other Ubuntu 22.04 variants would likely work as well.
+The IBIS platform is currently maintained for Linux Mint 21, macOS 13.7.5 and Windows 11. Other Ubuntu 22.04 variants would likely work as well. It may also work on older or newer OS versions (and possibly other platforms) as it relies only on cross-platform libraries, but is untested and support cannot be provided for them.
 
 ## Prerequisites
 
@@ -7,7 +7,7 @@ IBIS requires installation of the following dependencies before building:
 * [git](https://git-scm.com/downloads)
 * [CMake](https://cmake.org/download/) (minimum version 3.12)
 * [OpenCL](https://www.khronos.org/opencl/) (see platform-specific instructions for details)
-* [Qt](https://www.qt.io/download-open-source) (currently tested with 5.15.2)
+* [Qt](https://www.qt.io/download-open-source) (currently tested with 6.9.0)
 
 ### Windows
 
@@ -26,7 +26,7 @@ Optionally, you can also install package `cmake-qt-gui` to facilitate configurat
 
 ### macOS
 
-The only required dependency on macOS is Qt5. The simplest way to get Qt5 is to download the latest online installer from [their website](https://www.qt.io/download-open-source).
+The only required dependency on macOS is Qt. The simplest way to get Qt is to download the latest online installer from [their website](https://www.qt.io/download-open-source).
 
 ## Getting the code
 
@@ -55,7 +55,7 @@ You may find detailed instructions in the [Build instructions Windows 10](https:
 
 ###  Linux
 
-On Linux Mint (and other Debian-based systems), CMake should be able to find Qt5 if it is installed through the standard package manager. If installed through the online Qt installer, the path will need to be provided to CMake either through the command line flag -DQt5_DIR=</path/to/Qt/5.15.2/lib/cmake/Qt5> or by setting the Qt5_DIR option in the gui.
+The easiest is to install Qt from [their website](https://www.qt.io/download-open-source), using the online installer. The path will need to be provided to CMake either through the command line flag -DQt6_DIR=</path/to/Qt/6.9.0/lib/cmake/Qt6> or by setting the Qt6_DIR option in the gui.
 
 Once CMake succeeds just make:
   
