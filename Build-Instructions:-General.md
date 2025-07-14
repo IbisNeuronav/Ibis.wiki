@@ -53,7 +53,7 @@ The easiest way to build IBIS from scratch is to use the SuperBuild mechanism wh
   
 ### Windows
 
-You may find detailed instructions in the [Build instructions Windows 11](https://github.com/IbisNeuronav/Ibis/wiki/Build-Instructions-Windows-11).
+You may find detailed instructions in the [Build instructions Windows 11](https://github.com/IbisNeuronav/Ibis/wiki/Build-Instructions%3A-Windows%E2%80%90specific).
 
 ###  Linux
 
