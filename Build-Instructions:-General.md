@@ -18,9 +18,11 @@ Other dependencies can be downloaded from the above links. On Windows, IBIS addi
 
 ### Linux
 
-On Linux Mint, all required dependencies can be installed by running the following command:
+On Linux Mint, most required dependencies can be installed by running the following command:
 
-`> sudo apt-get install git cmake g++ libxt-dev qtbase5-dev qttools5-dev libqt5x11extras5-dev libglvnd-dev ocl-icd-libopencl1 ocl-icd-opencl-dev opencl-headers nvidia-cuda-dev`
+`> sudo apt-get install git cmake g++ libxt-dev libglvnd-dev ocl-icd-libopencl1 ocl-icd-opencl-dev opencl-headers nvidia-cuda-dev`
+
+The simplest way to get Qt is to download the latest online installer from [their website](https://www.qt.io/download-open-source).
 
 Optionally, you can also install package `cmake-qt-gui` to facilitate configuration.
 
@@ -51,11 +53,11 @@ The easiest way to build IBIS from scratch is to use the SuperBuild mechanism wh
   
 ### Windows
 
-You may find detailed instructions in the [Build instructions Windows 10](https://github.com/IbisNeuronav/Ibis/wiki/Build-Instructions-Windows-10).
+You may find detailed instructions in the [Build instructions Windows 11](https://github.com/IbisNeuronav/Ibis/wiki/Build-Instructions-Windows-11).
 
 ###  Linux
 
-The easiest is to install Qt from [their website](https://www.qt.io/download-open-source), using the online installer. The path will need to be provided to CMake either through the command line flag -DQt6_DIR=</path/to/Qt/6.9.0/lib/cmake/Qt6> or by setting the Qt6_DIR option in the gui.
+The path to Qt will need to be provided to CMake either through the command line flag -DQt6_DIR=</path/to/Qt/6.9.0/lib/cmake/Qt6> or by setting the Qt6_DIR option in the gui.
 
 Once CMake succeeds just make:
   
