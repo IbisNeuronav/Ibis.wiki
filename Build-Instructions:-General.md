@@ -1,4 +1,4 @@
-The IBIS platform is currently maintained for Linux Mint 21, macOS 13.7.5 and Windows 11. Other Ubuntu 22.04 variants would likely work as well. It may also work on older or newer OS versions (and possibly other platforms) as it relies only on cross-platform libraries, but is untested and support cannot be provided for them.
+The IBIS platform is currently maintained for Linux Mint 22, macOS 13.7.5 and Windows 11. Other Ubuntu 24.04 variants would likely work as well. It may also work on older or newer OS versions (and possibly other platforms) as it relies only on cross-platform libraries, but is untested and support cannot be provided for them.
 
 ## Prerequisites
 
@@ -7,7 +7,7 @@ IBIS requires installation of the following dependencies before building:
 * [git](https://git-scm.com/downloads)
 * [CMake](https://cmake.org/download/) (minimum version 3.12)
 * [OpenCL](https://www.khronos.org/opencl/) (see platform-specific instructions for details)
-* [Qt](https://www.qt.io/download-open-source) (currently tested with 6.9.0)
+* [Qt](https://www.qt.io/download-open-source) (currently tested with 6.9.1)
 
 ### Windows
 
@@ -57,7 +57,7 @@ You may find detailed instructions in the [Build instructions Windows 11](https:
 
 ###  Linux
 
-The path to Qt will need to be provided to CMake either through the command line flag -DQt6_DIR=</path/to/Qt/6.9.0/lib/cmake/Qt6> or by setting the Qt6_DIR option in the gui.
+The path to Qt will need to be provided to CMake either through the command line flag -DQt6_DIR=</path/to/Qt/<VERSION_NUMBER>/lib/cmake/Qt6> or by setting the Qt6_DIR option in the gui.
 
 Once CMake succeeds just make:
   
