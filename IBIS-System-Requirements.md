@@ -8,7 +8,7 @@ IBIS can easily be compiled for all major operating systems (Linux, macOS, Windo
 
 ## IBIS suggested setup:
 
-- Windows 11 64bit, macOS > 13.7, or Linux Mint 21
+- Windows 11 64bit, macOS > 13.7, or Linux Mint 22
 - at least 4GB of memory 
 - recommended dedicated graphics with at least 1GB or memory required only if you need registration and volume reconstruction
 - multi-core or multi-CPU setup useful
@@ -17,11 +17,11 @@ IBIS can easily be compiled for all major operating systems (Linux, macOS, Windo
 
 ## PlusToolkit
 
-In order to support a large range of hardware devices, IBIS can receive data from any OpenIGTLink-compatible device, most commonly the [Plus Toolkit](https://plustoolkit.github.io/). The PlusServer (part of the PLUS Toolkit) is an external executable that support communication with a wide variety of hardware devices and transmits the data to clients using a generic protocol: OpenIGTLink. Using this protocol, IBIS is able to connect to the PlusToolkit program and recover the data. See [Hardware Support in IBIS](https://github.com/IbisNeuronav/Ibis/wiki/Hardware-support-in-IBIS)
+In order to support a large range of hardware devices, IBIS can receive data from any OpenIGTLink-compatible device, most commonly the [Plus Toolkit](https://plustoolkit.github.io/). The PlusServer (part of the PLUS Toolkit) is an external executable that support communication with a wide variety of hardware devices and transmits the data to clients using the generic OpenIGTLink protocol. Using this protocol, IBIS is able to connect to the PlusToolkit program and recover the data. See [Hardware Support in IBIS](https://github.com/IbisNeuronav/Ibis/wiki/Hardware-support-in-IBIS)
 
 ## Qt
 
-Version >= 6.9.0
+Version >= 6.9.1
 
 ## OpenCl
 
@@ -33,11 +33,11 @@ General build instructions can be found [here](https://github.com/IbisNeuronav/I
 
 ## Windows 11
 
-This is our base platform as the PlusToolkit has the largest set of hardware drivers, allowing IBIS to work with devices such as ultrasound scanners, tracking systems or cameras for surgical microscopes. Windows-specific build instructions are available [here](https://github.com/IbisNeuronav/Ibis/wiki/Build-Instructions%3A-Windows%E2%80%90specific).
+PlusToolkit has the largest set of hardware drivers for Windows, allowing IBIS to work with devices such as ultrasound scanners, tracking systems or cameras for surgical microscopes. Windows-specific build instructions are available [here](https://github.com/IbisNeuronav/Ibis/wiki/Build-Instructions%3A-Windows%E2%80%90specific).
 
-## Linux Mint 21
+## Linux Mint 22
 
-PlusToolkit also supports a large array of hardware devices on most Linux distributions. We recommend and officially support Linux Mint 21. See [instructions](https://github.com/IbisNeuronav/Ibis/wiki/Build-Instructions%3A-General) on how to build IBIS on Linux.
+PlusToolkit also supports a large array of hardware devices on most Linux distributions. We recommend and officially support Linux Mint 22. See [instructions](https://github.com/IbisNeuronav/Ibis/wiki/Build-Instructions%3A-General) on how to build IBIS on Linux.
 
 ## macOS 
 
