@@ -18,7 +18,7 @@ Other dependencies can be downloaded from the above links. On Windows, IBIS addi
 
 ### Linux
 
-On Linux Mint, most required dependencies can be installed by running the following command:
+On Linux Mint, all required dependencies can be installed by running the following command:
 
 `> sudo apt-get install git cmake g++ libxt-dev libglvnd-dev ocl-icd-libopencl1 ocl-icd-opencl-dev opencl-headers nvidia-cuda-dev qt6-base-dev`
 
@@ -55,7 +55,7 @@ You may find detailed instructions in the [Build instructions Windows 11](https:
 
 ###  Linux
 
-The path to Qt will need to be provided to CMake either through the command line flag -DQt6_DIR=</path/to/Qt/<VERSION_NUMBER>/lib/cmake/Qt6> or by setting the Qt6_DIR option in the gui.
+If Qt isn't installed through system packages, the path to Qt will need to be provided to CMake either through the command line flag -DQt6_DIR=</path/to/Qt/<VERSION_NUMBER>/lib/cmake/Qt6> or by setting the Qt6_DIR option in the gui.
 
 Once CMake succeeds just make:
   
