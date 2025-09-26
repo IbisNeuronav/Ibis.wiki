@@ -7,7 +7,7 @@ IBIS requires installation of the following dependencies before building:
 * [git](https://git-scm.com/downloads)
 * [CMake](https://cmake.org/download/) (minimum version 3.12)
 * [OpenCL](https://www.khronos.org/opencl/) (see platform-specific instructions for details)
-* [Qt](https://www.qt.io/download-open-source) (currently tested with 6.9.1)
+* [Qt](https://www.qt.io/download-open-source) (currently tested with 6.4.2)
 
 ### Windows
 
