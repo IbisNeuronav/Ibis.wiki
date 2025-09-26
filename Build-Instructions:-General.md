@@ -20,9 +20,7 @@ Other dependencies can be downloaded from the above links. On Windows, IBIS addi
 
 On Linux Mint, most required dependencies can be installed by running the following command:
 
-`> sudo apt-get install git cmake g++ libxt-dev libglvnd-dev ocl-icd-libopencl1 ocl-icd-opencl-dev opencl-headers nvidia-cuda-dev`
-
-The simplest way to get Qt is to download the latest online installer from [their website](https://www.qt.io/download-open-source).
+`> sudo apt-get install git cmake g++ libxt-dev libglvnd-dev ocl-icd-libopencl1 ocl-icd-opencl-dev opencl-headers nvidia-cuda-dev qt6-base-dev`
 
 Optionally, you can also install package `cmake-qt-gui` to facilitate configuration.
 
