@@ -23,7 +23,7 @@ Qt (pronounced “cute”) is a software to develop GUIs (like that of IBIS) and
 2. Download [Qt](https://www.qt.io/download-open-source). 
 3. To download Qt, you will need to make an account. Do this when prompted by the installer. 
 4. Follow the Qt Setup installer
-5. Download Qt 5.12.9, unless more recent versions have been successfully tested with IBIS. Selecting components: 
+5. Download the [version of Qt that IBIS is currently tested with](https://github.com/IbisNeuronav/Ibis/wiki/Build-Instructions%3A-General). Selecting components: 
 
 ![image](https://user-images.githubusercontent.com/19712227/98265126-b76db180-1f56-11eb-9097-d594bb982416.png)    
 Figure 2.
